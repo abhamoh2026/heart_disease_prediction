@@ -1,0 +1,959 @@
+Age,Sex,ChestPainType,RestingBP,Cholesterol,FastingBS,RestingECG,MaxHR,ExerciseAngina,Oldpeak,ST_Slope,HeartDisease,Patient_ID,Hospital_Name
+40,M,ATA,140.0,289.0,0,Normal,172.0,N,0.0,Up,0,P00000,Cleveland Clinic
+49,F,NAP,160.0,180.0,0,Normal,156.0,N,1.0,Flat,1,P00001,Johns Hopkins
+37,M,ATA,130.0,283.0,0,ST,98.0,N,0.0,Up,0,P00002,Mayo Clinic
+48,F,ASY,138.0,214.0,0,Normal,108.0,Y,1.5,Flat,1,P00003,Johns Hopkins
+54,M,NAP,150.0,195.0,0,Normal,122.0,N,0.0,Up,0,P00004,Unknown
+39,M,NAP,120.0,339.0,0,Normal,170.0,N,0.0,Up,0,P00005,Johns Hopkins
+45,F,ATA,600.0,237.0,0,Normal,170.0,N,0.0,Up,0,P00006,Mayo Clinic
+54,M,ATA,110.0,208.0,0,Normal,142.0,N,0.0,Up,0,P00007,Cleveland Clinic
+37,M,ASY,140.0,207.0,0,Normal,130.0,Y,1.5,Flat,1,P00008,Cairo Hospital
+48,F,ATA,120.0,284.0,0,Normal,120.0,N,0.0,Up,0,P00009,Johns Hopkins
+37,F,NAP,130.0,211.0,0,Normal,142.0,N,0.0,Up,0,P00010,Mayo Clinic
+58,M,ATA,136.0,164.0,0,ST,99.0,Y,2.0,Flat,1,P00011,Cairo Hospital
+39,M,ATA,120.0,204.0,0,Normal,145.0,N,0.0,Up,0,P00012,Cairo Hospital
+49,M,ASY,140.0,234.0,0,Normal,140.0,Y,1.0,Flat,1,P00013,Unknown
+42,F,NAP,115.0,211.0,0,ST,137.0,N,0.0,Up,0,P00014,Cairo Hospital
+54,F,ata,120.0,273.0,0,Normal,150.0,N,N/A,Flat,0,P00015,Mayo Clinic
+38,M,ASY,110.0,196.0,0,Normal,166.0,N,0.0,Flat,1,P00016,Mayo Clinic
+43,F,ATA,120.0,201.0,0,Normal,165.0,N,0.0 mm,Up,0,P00017,Johns Hopkins
+60,M,ASY,100.0,248.0,0,Normal,125.0,N,1.0,Flat,1,P00018,Johns Hopkins
+36,M,ATA,120.0,267.0,0,Normal,160.0,N,3.0,Flat,1,P00019,Johns Hopkins
+180,F,TA,100.0,223.0,0,Normal,142.0,N,0.0,Up,0,P00020,Cairo Hospital
+44,M,ATA,120.0,184.0,0,Normal,142.0,N,1.0,Flat,0,P00021,Cairo Hospital
+49,F,ATA,124.0,201.0,0,Normal,164.0,N,N/A,Up,0,P00022,Unknown
+44,M,ATA,150.0,,0,Normal,150.0,Y,3.0,Flat,1,P00023,Johns Hopkins
+40,M,NAP,130.0,215.0,0,Normal,138.0,N,0.0,Up,0,P00024,Cleveland Clinic
+36,M,NAP,130.0,209.0,0,Normal,178.0,N,0.0,Up,0,P00025,Unknown
+53,M,ASY,124.0,260.0,0,ST,112.0,Y,3.0,Flat,0,P00026,Cleveland Clinic
+52,M,ATA,,284.0,0,Normal,118.0,N,0.0,Up,0,P00027,Cairo Hospital
+53,F,ATA,113.0,468.0,0,Normal,127.0,N,0.0,Up,0,P00028,Unknown
+51,M,ATA,125.0,188.0,0,Normal,145.0,N,0.0,Up,0,P00029,Unknown
+53,,NAP,145.0,,0,Normal,130.0,N,0.0,Flat,1,P00030,Mayo Clinic
+56,M,NAP,130.0,167.0,0,Normal,114.0,N,0.0,Up,0,P00031,Cairo Hospital
+54,M,ASY,125.0,224.0,0,Normal,122.0,N,,Flat,1,P00032,Cairo Hospital
+41,M,ASY,130.0,172.0,0,ST,130.0,N,2.0,Flat,1,P00033,Unknown
+43,F,ASYMPTOMATIC,,186.0,0,Normal,154.0,N,0.0,Up,0,P00034,Cairo Hospital
+32,M,ASYMPTOMATIC,125.0,254.0,0,Normal,155.0,N,0.0,Up,0,P00035,Unknown
+65,M,ASY,140.0,306.0,1,Normal,87.0,Y,1.5,Flat,1,P00036,Mayo Clinic
+41,F,ATA,110.0,250.0,0,ST,142.0,N,0.0,Up,0,P00037,Unknown
+48,F,ATA,120.0,177.0,1,ST,148.0,N,0.0,Up,0,P00038,Cairo Hospital
+48,F,ASY,150.0,,0,Normal,130.0,Y,1.0,Flat,0,P00039,Cairo Hospital
+54,F,ATA,150.0,230.0,0,Normal,,N,0.0,Up,0,P00040,Unknown
+54,F,NAP,130.0,294.0,0,ST,100.0,Y,0.0,Flat,1,P00041,Unknown
+35,M,ATA,,264.0,0,Normal,168.0,N,0.0,Up,0,P00042,Unknown
+52,M,NAP,140.0,259.0,0,ST,170.0,N,0.0 mm,Up,0,P00043,Johns Hopkins
+43,M,ASY,120.0,,0,Normal,120.0,Y,1.0,Flat,1,P00044,Cairo Hospital
+59,M,NAP,130.0,318.0,0,Normal,120.0,Y,1.0,Flat,0,P00045,Cairo Hospital
+37,M,ASY,120.0,223.0,0,Normal,168.0,N,0.0,Up,0,P00046,Johns Hopkins
+50,M,ATA,140.0,216.0,0,LVH ,170.0,N,0.0,Up,0,P00047,Unknown
+36,M,NAP,112.0,340.0,0,Normal,184.0,N,1.0,Flat,0,P00048,Mayo Clinic
+41,M,ASY,110.0,289.0,0,Normal,170.0,N,0.0,Flat,1,P00049,Unknown
+50,,ASY,130.0,233.0,0,Normal,121.0,Y,2.0,Flat,1,P00050,Unknown
+47,F,ASY,120.0,205.0,0,Normal,98.0,Y,2.0,Flat,1,P00051,Johns Hopkins
+45,M,ATA,140.0,224.0,1,Normal,122.0,N,0.0,Up,0,P00052,Cairo Hospital
+41,F,ATA,130.0,245.0,0,Normal,150.0,N,0.0,Up,0,P00053,Unknown
+52,F,ASY,130.0,180.0,0,Normal,140.0,Y,1.5,Flat,0,P00054,Cairo Hospital
+51,F,ATA,160.0,194.0,0,Normal,170.0,N,0.0 mm,Up,0,P00055,Cleveland Clinic
+31,M,ASY,120.0,270.0,0,Normal,153.0,Y,1.5 mm,Flat,1,P00056,Cairo Hospital
+58,M,NAP,130.0,213.0,0,ST,140.0,N,0.0,Flat,1,P00057,Mayo Clinic
+54,M,ASY,150.0,365.0,0,normal,134.0,N,1.0,Up,0,P00058,Mayo Clinic
+52,M,ASY,112.0,342.0,0,ST,96.0,Y,,Flat,1,P00059,Unknown
+49,M,ATA,100.0,253.0,0,Normal,,N,0.0,Up,0,P00060,Cairo Hospital
+43,F,NAP,150.0,254.0,0,normal,175.0,N,0.0,Up,0,P00061,Unknown
+45,M,ASY,140.0,224.0,0,Normal,144.0,N,0.0,Up,0,P00062,Johns Hopkins
+46,M,ASY,120.0,,0,Normal,125.0,Y,1.0,Flat,1,P00063,Mayo Clinic
+50,F,ATA,110.0,202.0,0,Normal,145.0,N,0.0,Up,0,P00064,Unknown
+37,F,ATA,,260.0,0,Normal,130.0,N,0.0,Up,0,P00065,Johns Hopkins
+45,F,ASY,132.0,297.0,0,Normal,144.0,N,0.0,Up,0,P00066,Unknown
+32,M,ATA,110.0,,0,Normal,184.0,N,0.0,Up,0,P00067,Cairo Hospital
+52,M,ASY,160.0,246.0,0,ST,82.0,Y,4.0,Flat,1,P00068,Cairo Hospital
+44,M,ASY,150.0,412.0,0,Normal,170.0,N,0.0,Up,0,P00069,Cairo Hospital
+57,M,ATA,140.0,,0,ST,145.0,Y,1.0,Flat,1,P00070,Cairo Hospital
+44,M,ATA,130.0,215.0,0,Normal,135.0,N,0.0,Up,0,P00071,Cleveland Clinic
+52,M,ASY,120.0,,0,LVH ,150.0,N,0.0,Flat,1,P00072,Johns Hopkins
+44,F,ASY,120.0,218.0,0,ST,115.0,N,0.0,Up,0,P00073,Johns Hopkins
+55,M,ASY,140.0,268.0,0,Normal,128.0,Y,1.5,Flat,1,P00074,Cairo Hospital
+46,M,NAP,150.0,163.0,0,Normal,116.0,N,0.0,Up,0,P00075,Cleveland Clinic
+32,M,ASY,118.0,529.0,0,LVH ,130.0,N,0.0,Flat,1,P00076,Cairo Hospital
+35,F,ASY,140.0,167.0,0,Normal,150.0,N,0.0,Up,0,P00077,Cleveland Clinic
+52,M,ASYMPTOMATIC,140.0,100.0,0,Normal,138.0,Y,0.0,Up,0,P00078,Cairo Hospital
+49,M,ASY,130.0,206.0,0,Normal,170.0,N,,Flat,1,P00079,Mayo Clinic
+55,M,NAP,110.0,277.0,0,Normal,160.0,N,0.0,Up,0,P00080,Mayo Clinic
+54,M,ATA,120.0,238.0,0,Normal,154.0,N,0.0,Up,0,P00081,Unknown
+63,M,ASY,150.0,223.0,0,Normal,115.0,N,0.0,Flat,1,P00082,Cairo Hospital
+52,M,ATA,160.0,196.0,0,Normal,165.0,N,0.0,Up,0,P00083,Johns Hopkins
+56,M,ASY,150.0,213.0,1,Normal,125.0,Y,,Flat,1,P00084,Unknown
+66,M,ASY,140.0,139.0,0,Normal,94.0,Y,1.0,Flat,1,P00085,Mayo Clinic
+65,M,ASY,170.0,,1,Normal,112.0,Y,2.0,Flat,1,P00086,Cairo Hospital
+53,F,ATA,140.0,216.0,0,Normal,142.0,Y,2.0,Flat,0,P00087,Unknown
+43,M,TA,120.0,291.0,0,ST,155.0,N,0.0,Flat,1,P00088,Cairo Hospital
+55,M,ASY,140.0,229.0,0,Normal,110.0,Y,0.5,Flat,0,P00089,Mayo Clinic
+49,F,ASYMPTOMATIC,,208.0,0,Normal,160.0,N,0.0,Up,0,P00090,Unknown
+39,M,ASY,130.0,307.0,0,Normal,140.0,N,0.0,Up,0,P00091,Mayo Clinic
+52,F,ATA,120.0,210.0,0,Normal,148.0,N,0.0,Up,0,P00092,Cleveland Clinic
+48,M,ASY,160.0,329.0,0,Normal,,Y,,Flat,1,P00093,Mayo Clinic
+39,F,ASYMPTOMATIC,110.0,182.0,0,ST,180.0,N,0.0,Up,0,P00094,Cairo Hospital
+58,M,ASY,130.0,263.0,0,Normal,140.0,Y,2.0,Flat,1,P00095,Johns Hopkins
+43,M,ATA,142.0,207.0,0,Normal,138.0,N,0.0,Up,0,P00096,Mayo Clinic
+39,M,NAP,160.0,147.0,1,Normal,160.0,N,0.0,Up,0,P00097,Johns Hopkins
+56,M,ASY,120.0,85.0,0,Normal,140.0,N,0.0 mm,Up,0,P00098,Cleveland Clinic
+41,M,ata,125.0,269.0,0,normal,144.0,N,0.0,Up,0,P00099,Unknown
+65,M,ASY,130.0,275.0,0,ST,115.0,Y,1.0,Flat,1,P00100,Unknown
+51,M,ASYMPTOMATIC,130.0,179.0,0,Normal,100.0,N,0.0,Up,0,P00101,Johns Hopkins
+40,F,ASY,150.0,392.0,0,Normal,130.0,N,2.0,Flat,1,P00102,Unknown
+40,M,ASY,120.0,466.0,1,Normal,152.0,Y,1.0,Flat,1,P00103,Mayo Clinic
+46,M,ASYMPTOMATIC,118.0,186.0,0,Normal,124.0,N,0.0,Flat,1,P00104,Johns Hopkins
+57,M,ATA,140.0,260.0,1,Normal,140.0,N,,Up,0,P00105,Cairo Hospital
+48,F,ASY,120.0,254.0,0,ST,110.0,N,0.0,Up,0,P00106,Mayo Clinic
+34,M,ATA,150.0,,0,ST,168.0,N,0.0 mm,Up,0,P00107,Mayo Clinic
+50,M,ASY,140.0,129.0,0,Normal,135.0,N,0.0,Up,0,P00108,Mayo Clinic
+39,M,ATA,190.0,241.0,0,Normal,106.0,N,,Up,0,P00109,Cairo Hospital
+59,F,ATA,130.0,,0,Normal,124.0,N,1.0,Flat,0,P00110,Cleveland Clinic
+57,M,ASY,,255.0,0,Normal,92.0,Y,3.0,Flat,1,P00111,Unknown
+47,M,ASY,140.0,276.0,1,Normal,125.0,Y,0.0,Up,0,P00112,Johns Hopkins
+38,M,ATA,140.0,297.0,0,Normal,150.0,N,0.0,Up,0,P00113,Cleveland Clinic
+49,,NAP,130.0,207.0,0,ST,135.0,N,0.0,Up,0,P00114,Johns Hopkins
+33,F,ASY,100.0,246.0,0,Normal,150.0,Y,1.0,Flat,1,P00115,Unknown
+38,,ASY,120.0,282.0,0,Normal,170.0,N,0.0,Flat,1,P00116,Cairo Hospital
+59,F,ASY,130.0,338.0,1,ST,130.0,Y,1.5,Flat,1,P00117,Mayo Clinic
+35,F,TA,120.0,160.0,0,ST,185.0,N,0.0,Up,0,P00118,Mayo Clinic
+34,M,TA,140.0,156.0,0,Normal,180.0,N,0.0,Flat,1,P00119,Cairo Hospital
+47,F,NAP,700.0,248.0,1,Normal,170.0,N,,Flat,1,P00120,Cleveland Clinic
+52,F,NAP,125.0,272.0,0,normal,139.0,N,0.0,Up,0,P00121,Cleveland Clinic
+46,M,ASY,110.0,240.0,0,ST,,N,0.0,Up,0,P00122,Johns Hopkins
+58,F,ATA,180.0,393.0,0,Normal,110.0,Y,1.0,Flat,1,P00123,Cairo Hospital
+58,M,ATA,130.0,230.0,0,Normal,150.0,N,0.0,Up,0,P00124,Cleveland Clinic
+54,M,ATA,120.0,246.0,0,Normal,110.0,N,0.0,Up,0,P00125,Cairo Hospital
+34,F,ATA,130.0,161.0,0,Normal,190.0,N,0.0,Up,0,P00126,Unknown
+48,F,ASY,108.0,163.0,0,Normal,175.0,N,2.0,Up,0,P00127,Mayo Clinic
+54,F,ATA,120.0,230.0,1,Normal,140.0,N,0.0,Up,0,P00128,Mayo Clinic
+42,,NAP,450.0,228.0,0,Normal,152.0,Y,,Flat,0,P00129,Mayo Clinic
+38,M,NAP,145.0,292.0,0,Normal,130.0,N,0.0,Up,0,P00130,Cairo Hospital
+46,M,ASY,110.0,202.0,0,Normal,150.0,Y,0.0,Flat,1,P00131,Cairo Hospital
+56,M,ASY,170.0,388.0,0,ST,122.0,Y,2.0,Flat,1,P00132,Johns Hopkins
+56,M,ASY,150.0,230.0,0,ST,124.0,Y,1.5,Flat,1,P00133,Mayo Clinic
+61,F,ASY,130.0,294.0,0,ST,120.0,Y,1.0,Flat,0,P00134,Johns Hopkins
+49,M,NAP,115.0,265.0,0,Normal,175.0,N,0.0,Flat,1,P00135,Mayo Clinic
+43,F,ATA,120.0,,0,ST,175.0,N,0.0 mm,Up,0,P00136,Johns Hopkins
+39,M,ATA,120.0,241.0,0,ST,146.0,N,2.0,Up,0,P00137,Johns Hopkins
+54,M,ASY,140.0,166.0,0,Normal,118.0,Y,0.0,Flat,1,P00138,Unknown
+43,M,ASY,150.0,,0,Normal,130.0,Y,2.0,Flat,1,P00139,Johns Hopkins
+52,M,ASY,160.0,331.0,0,Normal,94.0,Y,2.5,Flat,1,P00140,Cairo Hospital
+50,M,ASY,140.0,,0,ST,125.0,Y,2.5,Flat,1,P00141,Johns Hopkins
+47,M,ASY,160.0,291.0,0,ST,158.0,Y,3.0,Flat,1,P00142,Mayo Clinic
+53,M,ASY,140.0,243.0,0,Normal,155.0,N,0.0,Up,0,P00143,Johns Hopkins
+56,F,ATA,120.0,279.0,0,Normal,150.0,N,1.0,Flat,1,P00144,Cleveland Clinic
+39,M,ASY,110.0,273.0,0,Normal,132.0,N,0.0,Up,0,P00145,Mayo Clinic
+42,M,ATA,120.0,198.0,0,Normal,155.0,N,0.0,Up,0,P00146,Cleveland Clinic
+43,F,ATA,999.0,249.0,0,ST,176.0,N,0.0,Up,0,P00147,Mayo Clinic
+50,M,ATA,120.0,168.0,0,Normal,160.0,N,0.0,Up,0,P00148,Cairo Hospital
+54,M,ASY,130.0,603.0,1,Normal,125.0,Y,,Flat,1,P00149,Cairo Hospital
+39,M,ATA,130.0,215.0,0,Normal,120.0,N,0.0,Up,0,P00150,Cairo Hospital
+48,M,ATA,100.0,159.0,0,Normal,100.0,N,0.0,Up,0,P00151,Cleveland Clinic
+40,M,ATA,130.0,275.0,0,Normal,150.0,N,0.0,Up,0,P00152,Unknown
+55,M,ASY,120.0,270.0,0,Normal,140.0,N,0.0,Up,0,P00153,Mayo Clinic
+41,M,ATA,120.0,291.0,0,ST,160.0,N,0.0,Up,0,P00154,Cairo Hospital
+56,M,ASY,155.0,342.0,1,Normal,150.0,Y,3.0,Flat,1,P00155,Mayo Clinic
+38,M,ASY,110.0,190.0,0,Normal,150.0,Y,1.0,Flat,1,P00156,Cleveland Clinic
+49,M,ASY,140.0,185.0,0,Normal,130.0,N,0.0,Up,0,P00157,Unknown
+44,M,ASY,130.0,290.0,0,Normal,100.0,Y,2.0,Flat,1,P00158,Cleveland Clinic
+54,M,ATA,160.0,195.0,0,ST,130.0,N,1.0,Up,0,P00159,Mayo Clinic
+59,M,ASY,140.0,264.0,1,LVH,119.0,Y,0.0,Flat,1,P00160,Unknown
+49,M,ASY,128.0,212.0,0,Normal,96.0,Y,0.0,Flat,1,P00161,Unknown
+47,M,ATA,160.0,263.0,0,Normal,174.0,N,0.0,Up,0,P00162,Cleveland Clinic
+42,M,ATA,120.0,196.0,0,LVH ,150.0,N,0.0,Up,0,P00163,Cairo Hospital
+52,F,ATA,500.0,225.0,0,Normal,140.0,N,0.0,Up,0,P00164,Mayo Clinic
+46,M,TA,140.0,,1,Normal,175.0,N,2.0,Flat,1,P00165,Johns Hopkins
+50,M,ASY,140.0,231.0,0,ST,140.0,Y,5.0,Flat,1,P00166,Johns Hopkins
+48,M,ATA,140.0,238.0,0,Normal,118.0,N,0.0,Up,0,P00167,Cleveland Clinic
+58,M,ASY,135.0,222.0,0,Normal,100.0,N,0.0,Up,0,P00168,Mayo Clinic
+58,M,NAP,140.0,179.0,0,Normal,160.0,N,0.0,Up,0,P00169,Mayo Clinic
+29,M,ATA,120.0,243.0,0,Normal,160.0,N,0.0,Up,0,P00170,Cleveland Clinic
+40,M,NAP,140.0,235.0,0,Normal,188.0,N,0.0,Up,0,P00171,Mayo Clinic
+53,M,ATA,140.0,320.0,0,Normal,162.0,N,0.0,Up,0,P00172,Cairo Hospital
+49,M,NAP,140.0,187.0,0,Normal,172.0,N,0.0,Up,0,P00173,Cleveland Clinic
+52,M,ASY,140.0,,0,Normal,134.0,Y,2.0,Flat,1,P00174,Cairo Hospital
+43,M,ASY,140.0,288.0,0,Normal,135.0,Y,2.0,Flat,1,P00175,Mayo Clinic
+54,M,ASY,140.0,216.0,0,Normal,105.0,N,1.5,Flat,1,P00176,Cleveland Clinic
+59,M,ATA,140.0,287.0,0,normal,150.0,N,0.0,Up,0,P00177,Mayo Clinic
+37,M,NAP,130.0,194.0,0,Normal,150.0,N,0.0 mm,Up,0,P00178,Cleveland Clinic
+46,F,ASY,130.0,238.0,0,Normal,90.0,N,N/A,Up,0,P00179,Mayo Clinic
+52,M,ASY,130.0,225.0,0,normal,120.0,Y,2.0,Flat,1,P00180,Cairo Hospital
+51,M,ATA,130.0,224.0,0,Normal,,N,0.0,Up,0,P00181,Cairo Hospital
+52,M,ASY,140.0,404.0,0,Normal,124.0,Y,2.0,Flat,1,P00182,Mayo Clinic
+46,M,ASY,,238.0,0,ST,140.0,Y,1.0,Flat,0,P00183,Cleveland Clinic
+54,F,ATA,160.0,312.0,0,Normal,130.0,N,,Up,0,P00184,Johns Hopkins
+58,M,NAP,160.0,211.0,1,ST,92.0,N,0.0,Flat,1,P00185,Cairo Hospital
+58,M,ATA,130.0,251.0,0,Normal,110.0,N,0.0,Up,0,P00186,Cairo Hospital
+41,M,ASY,120.0,237.0,1,Normal,138.0,Y,1.0 mm,Flat,1,P00187,Johns Hopkins
+50,F,ASY,120.0,328.0,0,Normal,110.0,Y,1.0,Flat,0,P00188,Mayo Clinic
+53,M,ASY,,285.0,0,ST,120.0,Y,1.5,Flat,1,P00189,Cleveland Clinic
+46,M,ASY,180.0,280.0,0,ST,120.0,N,0.0 mm,Up,0,P00190,Mayo Clinic
+50,M,ASYMPTOMATIC,170.0,209.0,0,ST,116.0,N,0.0,Up,0,P00191,Unknown
+48,M,ata,130.0,,0,Normal,160.0,N,0.0,Up,0,P00192,Cairo Hospital
+45,M,NAP,135.0,192.0,0,Normal,110.0,N,0.0,Up,0,P00193,Unknown
+41,F,ATA,125.0,184.0,0,Normal,180.0,N,0.0,Up,0,P00194,Cairo Hospital
+62,F,TA,160.0,193.0,0,Normal,116.0,N,0.0,Up,0,P00195,Cairo Hospital
+49,M,ASY,120.0,297.0,0,Normal,132.0,N,,Flat,0,P00196,Unknown
+42,M,ATA,150.0,268.0,0,Normal,136.0,N,0.0,Up,0,P00197,Unknown
+53,M,ASY,120.0,246.0,0,Normal,116.0,Y,0.0,Flat,1,P00198,Mayo Clinic
+57,F,TA,130.0,308.0,0,Normal,98.0,N,1.0,Flat,0,P00199,Unknown
+47,,TA,110.0,249.0,0,Normal,150.0,N,0.0,Up,0,P00200,Mayo Clinic
+46,M,NAP,120.0,230.0,0,Normal,150.0,N,0.0,Up,0,P00201,Mayo Clinic
+42,M,NAP,160.0,147.0,0,Normal,146.0,N,0.0,Up,0,P00202,Mayo Clinic
+31,F,ATA,,219.0,0,ST,150.0,N,0.0,Up,0,P00203,Cairo Hospital
+56,M,ATA,130.0,184.0,0,Normal,100.0,N,0.0,Up,0,P00204,Cairo Hospital
+50,M,ASY,150.0,215.0,0,Normal,140.0,Y,0.0,Up,0,P00205,Unknown
+35,M,ATA,120.0,308.0,0,normal,180.0,N,0.0,Up,0,P00206,Cairo Hospital
+35,M,ATA,110.0,257.0,0,Normal,140.0,N,0.0,Flat,1,P00207,Unknown
+28,M,ATA,130.0,,0,LVH,185.0,N,0.0,Up,0,P00208,Cairo Hospital
+54,M,ASY,125.0,216.0,0,Normal,140.0,N,0.0,Flat,1,P00209,Cleveland Clinic
+48,M,ASY,106.0,263.0,1,Normal,110.0,N,0.0 mm,Flat,1,P00210,Cleveland Clinic
+50,F,NAP,140.0,288.0,0,Normal,140.0,Y,0.0,Flat,1,P00211,Unknown
+56,M,NAP,130.0,276.0,0,Normal,128.0,Y,1.0,Up,0,P00212,Cairo Hospital
+56,F,NAP,130.0,219.0,0,ST,164.0,N,0.0,Up,0,P00213,Cairo Hospital
+47,M,ASY,150.0,226.0,0,Normal,98.0,Y,1.5,Flat,1,P00214,Mayo Clinic
+30,F,TA,170.0,237.0,0,ST,170.0,N,0.0,Up,0,P00215,Johns Hopkins
+39,M,ASY,110.0,280.0,0,normal,150.0,N,0.0,Flat,1,P00216,Unknown
+54,M,NAP,120.0,217.0,0,Normal,137.0,N,0.0,Up,0,P00217,Johns Hopkins
+55,M,ATA,140.0,196.0,0,Normal,150.0,N,0.0,Up,0,P00218,Johns Hopkins
+29,M,ATA,140.0,263.0,0,Normal,170.0,N,0.0,Up,0,P00219,Unknown
+46,M,ASY,130.0,222.0,0,Normal,112.0,N,0.0,Flat,1,P00220,Cairo Hospital
+51,F,ASY,160.0,303.0,0,Normal,150.0,Y,1.0,Flat,1,P00221,Unknown
+48,F,NAP,120.0,195.0,0,Normal,125.0,N,0.0,Up,0,P00222,Johns Hopkins
+33,M,NAP,120.0,298.0,0,Normal,185.0,N,0.0,Up,0,P00223,Cairo Hospital
+55,M,ATA,120.0,999.0,1,Normal,137.0,N,0.0,Up,0,P00224,Cleveland Clinic
+50,M,ASY,145.0,264.0,0,Normal,150.0,N,0.0 mm,Flat,1,P00225,Unknown
+53,M,ata,120.0,195.0,0,Normal,140.0,N,0.0,Up,0,P00226,Unknown
+38,M,ASY,92.0,117.0,0,Normal,134.0,Y,2.5,Flat,1,P00227,Cairo Hospital
+41,M,ASYMPTOMATIC,120.0,295.0,0,Normal,170.0,N,0.0,Up,0,P00228,Cleveland Clinic
+37,F,ASY,130.0,173.0,0,ST,184.0,N,0.0,Up,0,P00229,Cleveland Clinic
+37,M,ASY,130.0,315.0,0,Normal,158.0,N,0.0,Up,0,P00230,Cairo Hospital
+40,M,NAP,130.0,,0,Normal,167.0,N,0.0,Up,0,P00231,Mayo Clinic
+38,F,ATA,120.0,275.0,0,Normal,129.0,N,0.0 mm,Up,0,P00232,Unknown
+41,M,ASY,112.0,250.0,0,Normal,142.0,N,0.0,Up,0,P00233,Unknown
+54,F,ATA,140.0,309.0,0,ST,,N,0.0,Up,0,P00234,Johns Hopkins
+39,M,ATA,120.0,200.0,0,Normal,,Y,1.0,Flat,0,P00235,Cairo Hospital
+1,M,ASY,120.0,336.0,0,Normal,118.0,Y,3.0,Flat,1,P00236,Johns Hopkins
+55,M,TA,140.0,295.0,0,normal,136.0,N,0.0,Flat,1,P00237,Johns Hopkins
+48,M,ASY,160.0,355.0,0,Normal,99.0,Y,2.0,Flat,1,P00238,Cleveland Clinic
+48,M,ASY,,193.0,0,Normal,102.0,Y,3.0,Flat,1,P00239,Unknown
+55,M,ATA,145.0,326.0,0,Normal,155.0,N,0.0,Up,0,P00240,Johns Hopkins
+54,M,ASYMPTOMATIC,200.0,198.0,0,Normal,142.0,Y,2.0,Flat,1,P00241,Cleveland Clinic
+55,M,ATA,160.0,292.0,1,Normal,143.0,Y,2.0,Flat,1,P00242,Cairo Hospital
+43,F,ATA,120.0,266.0,0,Normal,118.0,N,0.0 mm,Up,0,P00243,Johns Hopkins
+48,M,ASY,160.0,268.0,0,Normal,103.0,Y,1.0,Flat,1,P00244,Unknown
+54,M,TA,120.0,171.0,0,Normal,137.0,N,2.0,Up,0,P00245,Johns Hopkins
+54,M,NAP,120.0,237.0,0,Normal,150.0,Y,1.5,Flat,1,P00246,Cairo Hospital
+48,M,ASY,122.0,275.0,1,ST,150.0,Y,2.0,Down,1,P00247,Johns Hopkins
+45,M,ASYMPTOMATIC,130.0,15000.0,0,ST,130.0,Y,1.0,Flat,1,P00248,Unknown
+49,M,ASY,130.0,341.0,0,Normal,120.0,Y,1.0,Flat,1,P00249,Cleveland Clinic
+44,M,ASY,135.0,,0,Normal,135.0,N,0.0,Flat,1,P00250,Unknown
+48,M,ASY,120.0,260.0,0,Normal,115.0,N,2.0,Flat,1,P00251,Cleveland Clinic
+61,M,ASY,,292.0,0,ST,115.0,Y,,Up,0,P00252,Mayo Clinic
+62,M,ATA,140.0,271.0,0,Normal,152.0,N,1.0,Up,0,P00253,Unknown
+55,M,ASY,145.0,248.0,0,Normal,96.0,Y,2.0,Flat,1,P00254,Unknown
+53,F,NAP,120.0,274.0,0,Normal,130.0,N,0.0,Up,0,P00255,Cairo Hospital
+55,F,ATA,130.0,394.0,0,LVH,150.0,N,0.0,Up,0,P00256,Johns Hopkins
+36,M,NAP,150.0,160.0,0,Normal,172.0,N,0.0,Up,0,P00257,Cleveland Clinic
+51,,NAP,150.0,200.0,0,Normal,120.0,N,0.5,Up,0,P00258,Cleveland Clinic
+55,F,ATA,122.0,320.0,0,Normal,155.0,N,0.0,Up,0,P00259,Cairo Hospital
+46,M,ATA,140.0,275.0,0,Normal,165.0,Y,0.0,Up,0,P00260,Cairo Hospital
+54,F,ATA,120.0,221.0,0,Normal,138.0,N,1.0,Up,0,P00261,Johns Hopkins
+46,M,ASY,120.0,231.0,0,LVH ,115.0,Y,0.0,Flat,1,P00262,Johns Hopkins
+59,M,ASY,130.0,126.0,0,Normal,125.0,N,0.0,Flat,1,P00263,Unknown
+47,M,NAP,140.0,193.0,0,Normal,,Y,1.0,Flat,1,P00264,Mayo Clinic
+54,M,ATA,160.0,305.0,0,Normal,175.0,N,0.0,Up,0,P00265,Johns Hopkins
+52,M,ASY,130.0,298.0,0,Normal,110.0,Y,1.0,Flat,1,P00266,Cairo Hospital
+34,M,ASYMPTOMATIC,98.0,220.0,0,Normal,150.0,N,0.0,Up,0,P00267,Johns Hopkins
+54,M,ASY,130.0,242.0,0,Normal,91.0,Y,1.0,Flat,1,P00268,Cleveland Clinic
+47,F,NAP,130.0,235.0,0,Normal,145.0,N,2.0,Flat,0,P00269,Mayo Clinic
+45,M,ASY,,225.0,0,Normal,,N,0.0,Up,0,P00270,Unknown
+32,F,ATA,105.0,198.0,0,Normal,165.0,N,0.0,Up,0,P00271,Cleveland Clinic
+55,M,ASY,140.0,201.0,0,Normal,130.0,Y,3.0,Flat,1,P00272,Cleveland Clinic
+55,M,NAP,120.0,220.0,0,LVH,134.0,N,0.0,Up,0,P00273,Mayo Clinic
+45,F,ATA,180.0,295.0,0,Normal,,N,0.0,Up,0,P00274,Unknown
+59,M,NAP,180.0,213.0,0,Normal,100.0,N,0.0,Up,0,P00275,Cairo Hospital
+51,M,NAP,135.0,160.0,0,Normal,150.0,N,2.0,Flat,1,P00276,Unknown
+52,M,ASY,170.0,223.0,0,Normal,,Y,1.5,Flat,1,P00277,Johns Hopkins
+57,F,ASY,180.0,347.0,0,ST,126.0,Y,0.8,Flat,0,P00278,Cleveland Clinic
+54,F,ATA,130.0,253.0,0,ST,155.0,N,0.0,Up,0,P00279,Johns Hopkins
+60,M,NAP,120.0,,0,LVH,135.0,N,0.0,Up,0,P00280,Cairo Hospital
+49,M,ASY,150.0,222.0,0,Normal,122.0,N,2.0,Flat,1,P00281,Johns Hopkins
+51,F,NAP,130.0,220.0,0,LVH ,160.0,Y,2.0,Up,0,P00282,Unknown
+55,F,ATA,110.0,344.0,0,ST,160.0,N,0.0,Up,0,P00283,Johns Hopkins
+42,M,ASY,140.0,358.0,0,Normal,170.0,N,0.0,Up,0,P00284,Cairo Hospital
+51,F,NAP,110.0,190.0,0,Normal,120.0,N,0.0,Up,0,P00285,Cairo Hospital
+59,M,ASY,140.0,169.0,0,Normal,140.0,N,0.0,Up,0,P00286,Cairo Hospital
+53,M,ATA,120.0,181.0,0,normal,132.0,N,N/A,Up,0,P00287,Unknown
+48,F,ATA,133.0,308.0,0,ST,156.0,N,2.0,Up,0,P00288,Cairo Hospital
+36,M,ATA,120.0,166.0,0,Normal,180.0,N,0.0,Up,0,P00289,Cleveland Clinic
+48,M,NAP,110.0,,0,normal,138.0,N,0.0,Up,0,P00290,Cairo Hospital
+47,F,ATA,140.0,257.0,0,Normal,135.0,N,,Up,0,P00291,Johns Hopkins
+53,M,ASY,130.0,182.0,0,Normal,148.0,N,0.0,Up,0,P00292,Johns Hopkins
+65,M,ASY,115.0,0.0,0,Normal,93.0,Y,0.0,Flat,1,P00293,Johns Hopkins
+32,M,TA,95.0,0.0,1,Normal,127.0,N,0.7,Up,1,P00294,Unknown
+61,M,ASY,105.0,0.0,1,Normal,110.0,Y,1.5,Up,1,P00295,Johns Hopkins
+50,M,ASY,145.0,0.0,1,Normal,139.0,Y,0.7,Flat,1,P00296,Unknown
+57,M,ASY,110.0,0.0,1,ST,131.0,Y,1.4,Up,1,P00297,Unknown
+51,M,ASY,110.0,0.0,1,Normal,92.0,N,0.0,Flat,1,P00298,Cairo Hospital
+47,M,ASY,110.0,0.0,1,ST,149.0,N,2.1,Up,1,P00299,Cleveland Clinic
+60,M,ASY,160.0,0.0,1,Normal,149.0,N,0.4,Flat,1,P00300,Cairo Hospital
+55,M,ATA,140.0,0.0,0,ST,150.0,N,0.2,Up,0,P00301,Cairo Hospital
+53,M,ASY,125.0,0.0,1,Normal,120.0,N,,Up,1,P00302,Unknown
+62,F,ASY,120.0,0.0,1,ST,123.0,Y,1.7,Down,1,P00303,Unknown
+51,M,ASY,95.0,0.0,1,Normal,126.0,N,2.2,Flat,1,P00304,Johns Hopkins
+51,F,ata,120.0,0.0,1,Normal,127.0,Y,1.5,Up,1,P00305,Johns Hopkins
+55,M,ASY,115.0,0.0,1,Normal,155.0,N,0.1,Flat,1,P00306,Cairo Hospital
+53,M,ATA,130.0,0.0,0,ST,120.0,N,0.7,Down,0,P00307,Mayo Clinic
+58,M,ASY,115.0,0.0,1,Normal,138.0,N,0.5,Up,1,P00308,Mayo Clinic
+57,M,ASY,95.0,,1,Normal,182.0,N,0.7,Down,1,P00309,Johns Hopkins
+65,M,ASY,155.0,0.0,0,Normal,154.0,N,1.0,Up,0,P00310,Mayo Clinic
+60,M,ASYMPTOMATIC,125.0,0.0,1,Normal,110.0,N,0.1,Up,1,P00311,Johns Hopkins
+41,M,ASY,125.0,,1,Normal,176.0,N,1.6,Up,1,P00312,Unknown
+34,M,ASY,115.0,0.0,1,Normal,154.0,N,0.2,Up,1,P00313,Cairo Hospital
+53,M,ASY,80.0,0.0,0,Normal,141.0,Y,2.0,Down,0,P00314,Cleveland Clinic
+74,M,ATA,145.0,0.0,1,ST,123.0,N,1.3,Up,1,P00315,Cairo Hospital
+57,M,NAP,105.0,0.0,1,Normal,148.0,N,,Flat,1,P00316,Johns Hopkins
+56,M,ASY,140.0,0.0,1,Normal,121.0,Y,1.8,Up,1,P00317,Johns Hopkins
+61,M,ASY,130.0,0.0,1,Normal,77.0,N,2.5,Flat,1,P00318,Cairo Hospital
+68,M,ASY,145.0,0.0,1,Normal,136.0,N,1.8,Up,1,P00319,Johns Hopkins
+59,M,NAP,125.0,0.0,1,Normal,175.0,N,2.6,Flat,1,P00320,Mayo Clinic
+63,M,ASY,100.0,0.0,1,Normal,109.0,N,,Flat,1,P00321,Mayo Clinic
+38,F,ASY,105.0,0.0,1,Normal,166.0,N,,Up,1,P00322,Johns Hopkins
+62,M,ASY,115.0,0.0,1,normal,128.0,Y,2.5,Down,1,P00323,Johns Hopkins
+46,M,ASY,100.0,0.0,1,ST,133.0,N,-2.6,Flat,1,P00324,Mayo Clinic
+42,M,ASY,105.0,0.0,1,Normal,128.0,Y,-1.5,Down,1,P00325,Johns Hopkins
+45,M,NAP,110.0,0.0,0,Normal,138.0,N,-0.1,Up,0,P00326,Johns Hopkins
+59,M,ASY,125.0,0.0,1,Normal,119.0,Y,,Up,1,P00327,Cairo Hospital
+52,M,ASY,95.0,0.0,1,Normal,82.0,Y,0.8,Flat,1,P00328,Cleveland Clinic
+60,M,ASY,130.0,0.0,1,ST,130.0,Y,1.1,Down,1,P00329,Mayo Clinic
+60,M,NAP,115.0,0.0,1,Normal,143.0,N,2.4,Up,1,P00330,Cairo Hospital
+56,M,ASY,115.0,0.0,1,ST,82.0,N,-1.0,Up,1,P00331,Cleveland Clinic
+38,M,NAP,100.0,0.0,0,Normal,179.0,N,-1.1,Up,0,P00332,Johns Hopkins
+40,M,ASY,95.0,0.0,1,ST,144.0,N,0.0,Up,1,P00333,Johns Hopkins
+51,M,ASY,130.0,0.0,1,Normal,170.0,N,-0.7,Up,1,P00334,Cairo Hospital
+62,M,TA,120.0,0.0,1,LVH,134.0,N,-0.8,Flat,1,P00335,Johns Hopkins
+72,M,NAP,160.0,0.0,0,LVH,114.0,N,1.6,Flat,0,P00336,Unknown
+63,M,ASY,150.0,0.0,1,ST,154.0,N,3.7,Up,1,P00337,Cairo Hospital
+63,M,ASY,140.0,,1,LVH,149.0,N,,Up,1,P00338,Cleveland Clinic
+64,F,ASY,95.0,0.0,1,Normal,145.0,N,1.1,Down,1,P00339,Cairo Hospital
+43,M,ASY,100.0,0.0,1,Normal,122.0,N,1.5,Down,1,P00340,Mayo Clinic
+64,M,ASY,110.0,0.0,1,Normal,114.0,Y,1.3,Down,1,P00341,Cairo Hospital
+61,M,ASY,110.0,0.0,1,Normal,113.0,N,1.4,Flat,1,P00342,Johns Hopkins
+52,M,ASY,130.0,0.0,1,Normal,120.0,N,0.0,Flat,1,P00343,Johns Hopkins
+51,M,ASY,120.0,0.0,1,Normal,104.0,N,,Flat,1,P00344,Unknown
+69,M,ASYMPTOMATIC,135.0,0.0,0,Normal,130.0,N,0.0,Flat,1,P00345,Unknown
+59,M,ASY,120.0,0.0,0,Normal,115.0,N,0.0,Flat,1,P00346,Unknown
+48,M,ASYMPTOMATIC,,0.0,1,Normal,128.0,N,0.0,Flat,1,P00347,Cleveland Clinic
+69,M,ASY,137.0,0.0,0,ST,104.0,Y,1.6,Flat,1,P00348,Unknown
+36,M,ASY,110.0,0.0,1,Normal,125.0,Y,N/A,Flat,1,P00349,Cleveland Clinic
+53,M,ASY,120.0,,1,Normal,120.0,N,0.0,Flat,1,P00350,Unknown
+43,M,ASY,,0.0,0,ST,140.0,Y,0.5,Up,1,P00351,Cleveland Clinic
+56,,ASY,120.0,0.0,0,ST,100.0,Y,-1.0,Down,1,P00352,Cairo Hospital
+58,M,ASY,130.0,0.0,0,ST,100.0,Y,1.0,Flat,1,P00353,Cairo Hospital
+55,M,ASY,120.0,0.0,0,ST,92.0,N,0.3,Up,1,P00354,Johns Hopkins
+67,M,TA,145.0,,0,LVH,125.0,N,0.0,Flat,1,P00355,Cleveland Clinic
+46,M,ASY,,0.0,0,Normal,113.0,Y,N/A,Flat,1,P00356,Mayo Clinic
+53,M,ATA,120.0,0.0,0,Normal,95.0,N,,Flat,1,P00357,Johns Hopkins
+38,M,NAP,115.0,0.0,0,Normal,128.0,Y,0.0,Flat,1,P00358,Cairo Hospital
+53,M,NAP,105.0,0.0,0,Normal,,N,N/A,Flat,1,P00359,Cleveland Clinic
+62,M,NAP,160.0,0.0,0,Normal,72.0,Y,N/A,Flat,1,P00360,Unknown
+47,M,ASY,,0.0,0,Normal,124.0,Y,0.0,Flat,1,P00361,Mayo Clinic
+56,M,NAP,155.0,0.0,0,ST,99.0,N,0.0,Flat,1,P00362,Cairo Hospital
+56,M,ASY,120.0,,0,ST,148.0,N,0.0,Flat,1,P00363,Johns Hopkins
+56,M,NAP,120.0,0.0,0,Normal,97.0,N,0.0,Flat,0,P00364,Cleveland Clinic
+64,F,ASY,200.0,0.0,0,Normal,140.0,Y,1.0,Flat,1,P00365,Mayo Clinic
+61,M,ASY,150.0,0.0,0,Normal,117.0,Y,,Flat,1,P00366,Cleveland Clinic
+68,M,ASY,135.0,0.0,0,ST,120.0,Y,,Up,1,P00367,Unknown
+57,M,ASY,140.0,0.0,0,Normal,,Y,2.0,Flat,1,P00368,Johns Hopkins
+63,M,ASY,150.0,0.0,0,Normal,86.0,Y,2.0,Flat,1,P00369,Cleveland Clinic
+60,M,ASYMPTOMATIC,135.0,0.0,0,Normal,63.0,Y,0.5,Up,1,P00370,Cairo Hospital
+66,M,ASY,150.0,0.0,0,Normal,108.0,Y,2.0,Flat,1,P00371,Johns Hopkins
+63,M,ASY,185.0,0.0,0,Normal,98.0,Y,0.0,Up,1,P00372,Cairo Hospital
+59,M,ASY,135.0,0.0,0,Normal,115.0,Y,1.0,Flat,1,P00373,Cleveland Clinic
+61,M,ASY,125.0,0.0,0,Normal,105.0,Y,0.0,Down,1,P00374,Johns Hopkins
+73,F,NAP,160.0,0.0,0,ST,121.0,N,0.0,Up,1,P00375,Cairo Hospital
+47,M,ata,155.0,0.0,0,Normal,,Y,1.0,Flat,1,P00376,Unknown
+65,M,ASY,160.0,,1,ST,122.0,N,1.2,Flat,1,P00377,Unknown
+70,M,ASY,140.0,0.0,1,Normal,157.0,Y,N/A,Flat,1,P00378,Cleveland Clinic
+50,M,ASY,120.0,0.0,0,ST,156.0,Y,0.0,Up,1,P00379,Johns Hopkins
+60,M,ASY,160.0,0.0,0,ST,99.0,Y,0.5,Flat,1,P00380,Mayo Clinic
+50,M,ASY,115.0,0.0,0,Normal,120.0,Y,0.5,Flat,1,P00381,Johns Hopkins
+43,M,ASY,115.0,0.0,0,Normal,145.0,Y,2.0,Flat,1,P00382,Unknown
+38,F,ASY,110.0,0.0,0,Normal,156.0,N,0.0,Flat,1,P00383,Cairo Hospital
+54,,ASY,120.0,0.0,0,Normal,155.0,N,0.0,Flat,1,P00384,Mayo Clinic
+61,M,ASY,150.0,0.0,0,Normal,105.0,Y,0.0 mm,Flat,1,P00385,Cleveland Clinic
+42,M,ASYMPTOMATIC,145.0,0.0,0,Normal,99.0,Y,0.0,Flat,1,P00386,Mayo Clinic
+53,M,ASY,130.0,0.0,0,normal,135.0,Y,1.0,Flat,1,P00387,Cleveland Clinic
+55,M,ASYMPTOMATIC,,0.0,0,Normal,83.0,N,0.0,Flat,1,P00388,Mayo Clinic
+61,M,ASY,160.0,0.0,1,ST,145.0,N,1.0,Flat,1,P00389,Cleveland Clinic
+51,M,ASY,140.0,0.0,0,Normal,60.0,N,0.0,Flat,1,P00390,Cleveland Clinic
+70,M,ASY,115.0,0.0,0,ST,92.0,Y,0.0,Flat,1,P00391,Mayo Clinic
+61,M,ASY,130.0,0.0,0,LVH,115.0,N,0.0,Flat,1,P00392,Mayo Clinic
+38,M,ASY,150.0,0.0,1,Normal,120.0,Y,0.7,Flat,1,P00393,Cleveland Clinic
+57,M,ASY,160.0,0.0,1,Normal,98.0,Y,2.0,Flat,1,P00394,Unknown
+38,M,ASY,135.0,0.0,1,Normal,150.0,N,0.0,Flat,1,P00395,Mayo Clinic
+62,F,TA,140.0,0.0,1,Normal,143.0,N,N/A,Flat,1,P00396,Johns Hopkins
+58,M,ASY,170.0,0.0,1,ST,105.0,Y,0.0,Flat,1,P00397,Cairo Hospital
+52,M,ASY,,0.0,1,Normal,122.0,Y,1.0,Up,1,P00398,Cleveland Clinic
+61,M,NAP,200.0,0.0,1,ST,70.0,N,0.0,Flat,1,P00399,Cleveland Clinic
+50,F,ASY,160.0,0.0,1,Normal,,N,0.0,Flat,1,P00400,Cairo Hospital
+51,M,ASY,130.0,0.0,1,ST,163.0,N,0.0,Flat,1,P00401,Unknown
+65,M,ASY,145.0,0.0,1,ST,67.0,N,,Flat,1,P00402,Cairo Hospital
+52,M,ASY,135.0,0.0,1,Normal,128.0,Y,2.0,Flat,1,P00403,Mayo Clinic
+47,M,NAP,110.0,0.0,1,Normal,120.0,Y,0.0,Flat,1,P00404,Cairo Hospital
+35,M,ASY,120.0,0.0,1,Normal,130.0,Y,1.2,Flat,1,P00405,Cleveland Clinic
+57,M,ASY,140.0,0.0,1,Normal,100.0,Y,0.0,Flat,1,P00406,Cairo Hospital
+62,,ASY,115.0,0.0,1,Normal,72.0,Y,N/A,Flat,1,P00407,Johns Hopkins
+59,M,ASY,110.0,0.0,1,Normal,94.0,N,0.0,Flat,1,P00408,Mayo Clinic
+53,M,NAP,160.0,0.0,1,LVH,122.0,Y,0.0,Flat,1,P00409,Cairo Hospital
+62,M,ASY,150.0,0.0,1,ST,78.0,N,2.0,Flat,1,P00410,Cleveland Clinic
+54,M,ASY,180.0,0.0,1,Normal,150.0,N,1.5,Flat,1,P00411,Mayo Clinic
+56,M,ASY,125.0,0.0,1,Normal,103.0,Y,,Flat,1,P00412,Cleveland Clinic
+56,M,NAP,125.0,0.0,1,Normal,98.0,N,-2.0,Flat,1,P00413,Unknown
+54,,ASY,130.0,0.0,1,Normal,110.0,Y,3.0,Flat,1,P00414,Johns Hopkins
+66,F,ASY,,0.0,1,Normal,90.0,N,0.0,Flat,1,P00415,Unknown
+63,M,ASY,140.0,260.0,0,ST,112.0,Y,3.0,Flat,1,P00416,Johns Hopkins
+44,M,ata,130.0,209.0,0,ST,127.0,N,0.0,Up,0,P00417,Cairo Hospital
+60,M,ASY,132.0,218.0,0,ST,140.0,Y,1.5,Down,1,P00418,Mayo Clinic
+55,M,ata,142.0,228.0,0,ST,149.0,Y,2.5,Up,1,P00419,Cairo Hospital
+66,M,NAP,110.0,213.0,1,LVH,99.0,Y,1.3,Flat,0,P00420,Johns Hopkins
+66,M,NAP,120.0,0.0,0,ST,120.0,N,-0.5,Up,0,P00421,Johns Hopkins
+65,M,ASY,150.0,,1,ST,105.0,Y,0.0,Flat,1,P00422,Johns Hopkins
+60,M,NAP,180.0,0.0,0,ST,140.0,Y,1.5,Flat,0,P00423,Cleveland Clinic
+60,M,NAP,120.0,0.0,1,Normal,141.0,Y,2.0,Up,1,P00424,Mayo Clinic
+60,M,ATA,160.0,267.0,1,ST,,N,0.5,Flat,1,P00425,Cairo Hospital
+56,M,ATA,126.0,166.0,0,ST,140.0,N,0.0,Up,0,P00426,Cairo Hospital
+59,M,ASY,140.0,0.0,0,ST,117.0,Y,1.0,Flat,1,P00427,Unknown
+62,M,ASY,110.0,0.0,0,Normal,120.0,Y,,Flat,1,P00428,Johns Hopkins
+63,M,NAP,133.0,0.0,0,LVH,120.0,Y,1.0,Flat,1,P00429,Johns Hopkins
+57,M,ASY,128.0,0.0,1,ST,148.0,Y,1.0,Flat,1,P00430,Johns Hopkins
+62,M,ASY,120.0,220.0,0,ST,86.0,N,0.0,Up,0,P00431,Cairo Hospital
+63,M,ASY,170.0,177.0,0,Normal,84.0,Y,2.5,Down,1,P00432,Unknown
+46,M,ASY,110.0,236.0,0,Normal,125.0,Y,2.0,Flat,1,P00433,Cleveland Clinic
+63,M,ASY,126.0,0.0,0,ST,120.0,N,1.5,Down,0,P00434,Mayo Clinic
+60,M,ASY,152.0,0.0,0,ST,118.0,Y,0.0,Up,0,P00435,Cleveland Clinic
+4,M,ASYMPTOMATIC,116.0,0.0,0,Normal,124.0,N,1.0,Up,1,P00436,Cairo Hospital
+64,M,ASY,,0.0,1,ST,106.0,N,2.0,Flat,1,P00437,Johns Hopkins
+63,M,NAP,130.0,0.0,0,ST,111.0,Y,0.0,Flat,1,P00438,Mayo Clinic
+74,M,NAP,138.0,0.0,0,Normal,116.0,N,,Up,0,P00439,Cairo Hospital
+52,M,NAP,128.0,0.0,0,ST,180.0,N,3.0,Up,1,P00440,Cairo Hospital
+69,M,ASY,130.0,0.0,1,ST,129.0,N,1.0,Flat,1,P00441,Cairo Hospital
+51,M,ASY,128.0,,1,ST,125.0,Y,1.2,Flat,1,P00442,Mayo Clinic
+60,M,ASY,130.0,186.0,1,ST,140.0,Y,0.5,Flat,1,P00443,Mayo Clinic
+56,M,ASY,120.0,100.0,0,Normal,120.0,Y,1.5,Flat,1,P00444,Unknown
+55,M,NAP,136.0,,0,ST,124.0,Y,1.6,Flat,1,P00445,Unknown
+54,M,ASY,130.0,0.0,0,ST,117.0,Y,1.4,Flat,1,P00446,Cleveland Clinic
+77,M,ASY,124.0,171.0,0,ST,110.0,Y,2.0,Up,1,P00447,Mayo Clinic
+63,,ASY,,230.0,1,Normal,105.0,Y,1.0,Flat,1,P00448,Mayo Clinic
+55,M,NAP,0.0,0.0,0,Normal,155.0,N,1.5,Flat,1,P00449,Mayo Clinic
+52,M,NAP,122.0,0.0,0,Normal,110.0,Y,2.0,Down,1,P00450,Unknown
+64,M,ASY,144.0,0.0,0,ST,122.0,Y,1.0,Flat,1,P00451,Cairo Hospital
+60,M,ASY,140.0,281.0,0,ST,118.0,Y,1.5,Flat,1,P00452,Johns Hopkins
+60,M,ASY,120.0,0.0,0,Normal,133.0,Y,2.0,Up,0,P00453,Unknown
+58,M,ASY,136.0,203.0,1,Normal,123.0,Y,1.2,Flat,1,P00454,Mayo Clinic
+59,M,ASY,,0.0,0,ST,131.0,Y,1.5,Up,0,P00455,Unknown
+61,M,NAP,120.0,0.0,0,Normal,80.0,Y,0.0,Flat,1,P00456,Cleveland Clinic
+40,M,ASYMPTOMATIC,125.0,0.0,1,Normal,165.0,N,0.0,Flat,1,P00457,Mayo Clinic
+61,M,ASY,134.0,0.0,1,ST,86.0,N,1.5,Flat,1,P00458,Cleveland Clinic
+41,M,ASY,104.0,8000.0,0,LVH ,111.0,N,0.0,Up,0,P00459,Mayo Clinic
+57,M,ASY,139.0,277.0,1,ST,118.0,Y,1.9,Flat,1,P00460,Unknown
+63,M,ASY,136.0,0.0,0,Normal,,Y,0.0,Flat,1,P00461,Cairo Hospital
+59,M,ata,122.0,233.0,0,Normal,117.0,Y,1.3,Down,1,P00462,Johns Hopkins
+51,M,ASY,128.0,0.0,0,Normal,107.0,N,0.0,Up,0,P00463,Cleveland Clinic
+59,M,NAP,131.0,0.0,0,Normal,128.0,Y,2.0,Down,1,P00464,Unknown
+42,M,NAP,134.0,240.0,0,Normal,160.0,N,0.0,Up,0,P00465,Cairo Hospital
+55,M,NAP,120.0,0.0,0,ST,125.0,Y,2.5,Flat,1,P00466,Unknown
+63,F,ATA,132.0,0.0,0,Normal,130.0,N,0.1,Up,0,P00467,Cleveland Clinic
+62,M,ASY,152.0,153.0,0,ST,97.0,Y,1.6,Up,1,P00468,Johns Hopkins
+56,M,ATA,124.0,224.0,1,Normal,161.0,N,2.0,Flat,0,P00469,Unknown
+53,M,ASY,126.0,0.0,0,Normal,106.0,N,0.0,Flat,1,P00470,Mayo Clinic
+68,M,ASY,138.0,0.0,0,Normal,130.0,Y,3.0,Flat,1,P00471,Cairo Hospital
+53,M,ASY,154.0,0.0,1,ST,140.0,Y,,Flat,1,P00472,Unknown
+60,M,NAP,141.0,316.0,1,ST,122.0,Y,1.7,Flat,1,P00473,Cairo Hospital
+62,M,ATA,131.0,0.0,0,Normal,130.0,N,0.1,Up,0,P00474,Mayo Clinic
+59,M,ASY,178.0,0.0,1,LVH,120.0,Y,0.0,Flat,1,P00475,Johns Hopkins
+51,M,ASY,132.0,218.0,1,LVH,139.0,N,0.1,Up,0,P00476,Johns Hopkins
+61,M,ASY,110.0,0.0,1,normal,108.0,Y,,Down,1,P00477,Mayo Clinic
+57,M,ASY,130.0,311.0,1,ST,,Y,2.0,Flat,1,P00478,Cairo Hospital
+56,M,NAP,170.0,0.0,0,LVH,123.0,Y,2.5,Flat,1,P00479,Unknown
+58,M,ATA,126.0,0.0,1,Normal,110.0,Y,2.0 mm,Flat,1,P00480,Mayo Clinic
+69,M,NAP,140.0,,1,ST,118.0,N,2.5,Down,1,P00481,Cleveland Clinic
+67,M,TA,,270.0,1,Normal,125.0,N,2.5,Up,1,P00482,Cairo Hospital
+58,M,ASY,120.0,,0,LVH,106.0,Y,1.5,Down,1,P00483,Johns Hopkins
+65,M,ASY,,0.0,0,Normal,112.0,Y,1.1,Flat,1,P00484,Mayo Clinic
+63,M,ATA,139.0,217.0,1,ST,,Y,1.2,Flat,1,P00485,Johns Hopkins
+55,M,ATA,110.0,214.0,1,ST,180.0,N,0.4,Up,0,P00486,Cairo Hospital
+57,M,ASY,140.0,214.0,0,ST,144.0,Y,2.0,Flat,1,P00487,Johns Hopkins
+65,M,TA,,252.0,0,Normal,135.0,N,0.3,Up,0,P00488,Mayo Clinic
+54,M,ASY,136.0,220.0,0,Normal,140.0,Y,3.0,Flat,1,P00489,Cairo Hospital
+72,M,NAP,120.0,214.0,0,Normal,102.0,Y,1.0,Flat,1,P00490,Cleveland Clinic
+75,M,ASY,170.0,203.0,1,ST,108.0,N,0.0,Flat,1,P00491,Mayo Clinic
+6,M,TA,130.0,0.0,0,ST,145.0,N,3.0,Flat,1,P00492,Unknown
+51,M,NAP,137.0,339.0,0,Normal,127.0,Y,1.7,Flat,1,P00493,Mayo Clinic
+60,M,ASY,142.0,216.0,0,Normal,110.0,Y,2.5,Flat,1,P00494,Cairo Hospital
+64,F,ASY,142.0,276.0,0,Normal,140.0,Y,1.0,Flat,1,P00495,Mayo Clinic
+58,M,ASY,,458.0,1,Normal,69.0,N,1.0,Down,0,P00496,Cleveland Clinic
+61,M,ASY,146.0,241.0,0,Normal,148.0,Y,3.0,Down,1,P00497,Cleveland Clinic
+67,M,ASY,160.0,384.0,1,ST,130.0,Y,0.0,Flat,1,P00498,Unknown
+62,,ASY,135.0,,0,Normal,130.0,Y,1.0,Flat,1,P00499,Johns Hopkins
+65,M,ASY,136.0,248.0,0,Normal,140.0,Y,4.0,Down,1,P00500,Cairo Hospital
+63,M,ASY,130.0,308.0,0,Normal,138.0,Y,2.0,Flat,1,P00501,Cairo Hospital
+69,M,ASY,140.0,208.0,0,ST,140.0,Y,2.0,Flat,1,P00502,Johns Hopkins
+51,M,ASY,132.0,227.0,1,ST,138.0,N,0.2,Up,0,P00503,Cleveland Clinic
+62,M,ASY,158.0,210.0,1,Normal,112.0,Y,3.0 mm,Down,1,P00504,Cleveland Clinic
+55,M,NAP,136.0,245.0,1,ST,131.0,Y,N/A,Flat,1,P00505,Mayo Clinic
+75,M,ASY,,225.0,0,Normal,112.0,Y,3.0,Flat,1,P00506,Unknown
+40,M,NAP,106.0,240.0,0,Normal,80.0,Y,0.0,Up,0,P00507,Unknown
+67,M,ASY,120.0,0.0,1,Normal,150.0,N,1.5,Down,1,P00508,Unknown
+58,M,ASY,110.0,198.0,0,Normal,110.0,N,,Flat,1,P00509,Mayo Clinic
+60,M,ASY,136.0,195.0,0,Normal,126.0,N,0.3 mm,Up,0,P00510,Unknown
+63,M,ASY,160.0,267.0,1,ST,88.0,Y,2.0,Flat,1,P00511,Johns Hopkins
+35,M,NAP,123.0,161.0,0,ST,153.0,N,-0.1,Up,0,P00512,Mayo Clinic
+62,,TA,112.0,258.0,0,ST,150.0,Y,1.3,Flat,1,P00513,Johns Hopkins
+43,M,ASY,122.0,0.0,0,Normal,120.0,N,N/A,Up,1,P00514,Mayo Clinic
+63,M,NAP,130.0,0.0,1,ST,160.0,N,3.0,Flat,0,P00515,Unknown
+68,M,NAP,150.0,195.0,1,Normal,132.0,N,0.0,Flat,1,P00516,Johns Hopkins
+65,M,ASY,150.0,235.0,0,Normal,120.0,Y,1.5,Flat,1,P00517,Johns Hopkins
+48,M,NAP,102.0,0.0,1,ST,110.0,Y,1.0,Down,1,P00518,Johns Hopkins
+63,M,ASY,96.0,,0,ST,121.0,Y,1.0,Up,1,P00519,Mayo Clinic
+64,M,ASY,130.0,223.0,0,ST,128.0,N,0.5,Flat,0,P00520,Cairo Hospital
+61,M,ASY,120.0,282.0,0,ST,135.0,Y,,Down,1,P00521,Unknown
+50,M,ASY,144.0,349.0,0,LVH,120.0,Y,1.0 mm,Up,1,P00522,Johns Hopkins
+59,M,ASY,124.0,160.0,0,Normal,117.0,Y,1.0,Flat,1,P00523,Cairo Hospital
+55,M,ASY,150.0,160.0,0,ST,150.0,N,,Up,0,P00524,Unknown
+45,M,NAP,130.0,236.0,0,Normal,144.0,N,0.1,Up,0,P00525,Unknown
+65,M,ata,144.0,312.0,0,LVH,113.0,Y,1.7,Flat,1,P00526,Johns Hopkins
+61,M,ATA,139.0,283.0,0,Normal,135.0,N,0.3,Up,0,P00527,Johns Hopkins
+49,M,NAP,131.0,142.0,0,Normal,127.0,Y,1.5,Flat,1,P00528,Mayo Clinic
+72,M,ASY,143.0,211.0,0,Normal,109.0,Y,1.4,Flat,1,P00529,Cairo Hospital
+50,M,ASY,133.0,218.0,0,Normal,128.0,Y,1.1,Flat,1,P00530,Cairo Hospital
+64,M,ASY,143.0,,1,ST,115.0,Y,1.8,Flat,1,P00531,Johns Hopkins
+55,M,ASY,116.0,186.0,1,ST,102.0,N,0.0,Flat,1,P00532,Unknown
+63,M,ASY,110.0,252.0,0,ST,140.0,Y,N/A,Flat,1,P00533,Johns Hopkins
+59,M,ASY,125.0,222.0,0,Normal,135.0,Y,2.5,Down,1,P00534,Unknown
+56,M,ASY,130.0,,0,LVH,,Y,1.0,Flat,1,P00535,Unknown
+62,M,NAP,133.0,0.0,1,ST,,Y,1.2,Flat,1,P00536,Johns Hopkins
+7,M,ASY,150.0,258.0,1,ST,130.0,Y,4.0,Down,1,P00537,Cleveland Clinic
+54,M,ASY,,202.0,1,Normal,112.0,Y,2.0,Flat,1,P00538,Cairo Hospital
+57,M,ASY,110.0,197.0,0,LVH,100.0,N,0.0,Up,0,P00539,Unknown
+62,M,NAP,138.0,204.0,0,ST,122.0,Y,1.2,Flat,1,P00540,Unknown
+76,M,NAP,104.0,,0,LVH,120.0,N,3.5,Down,1,P00541,Cleveland Clinic
+54,F,ASY,138.0,274.0,0,Normal,105.0,Y,1.5,Flat,1,P00542,Mayo Clinic
+70,M,ASY,170.0,192.0,0,ST,129.0,Y,3.0 mm,Down,1,P00543,Cleveland Clinic
+61,F,ATA,140.0,,1,Normal,120.0,Y,0.0,Up,0,P00544,Cleveland Clinic
+48,M,ASY,132.0,272.0,0,ST,139.0,N,0.2,Up,0,P00545,Unknown
+48,M,ASYMPTOMATIC,132.0,220.0,1,ST,162.0,N,0.0,Flat,1,P00546,Cairo Hospital
+61,M,TA,142.0,200.0,1,ST,100.0,N,1.5,Down,1,P00547,Cleveland Clinic
+66,M,ASY,112.0,261.0,0,Normal,140.0,N,1.5,Up,1,P00548,Mayo Clinic
+68,M,TA,139.0,181.0,1,normal,,N,0.2,Up,0,P00549,Johns Hopkins
+55,M,ASY,172.0,260.0,0,Normal,73.0,N,2.0,Flat,1,P00550,Cleveland Clinic
+62,M,NAP,120.0,,0,LVH,86.0,N,0.0,Up,0,P00551,Cleveland Clinic
+71,M,NAP,144.0,221.0,0,Normal,108.0,Y,1.8,Flat,1,P00552,Mayo Clinic
+74,M,TA,145.0,216.0,1,Normal,116.0,Y,1.8,Flat,1,P00553,Cairo Hospital
+53,M,NAP,155.0,175.0,1,normal,160.0,N,0.3,Up,0,P00554,Cleveland Clinic
+58,M,NAP,150.0,219.0,0,ST,118.0,Y,0.0,Flat,1,P00555,Cleveland Clinic
+75,M,ASY,160.0,310.0,1,Normal,112.0,Y,N/A,Down,0,P00556,Cairo Hospital
+56,M,NAP,137.0,208.0,1,ST,122.0,Y,1.8,Flat,1,P00557,Mayo Clinic
+58,M,NAP,137.0,232.0,0,ST,124.0,Y,1.4,Flat,1,P00558,Cleveland Clinic
+64,M,ASY,134.0,273.0,0,Normal,102.0,Y,4.0,Down,1,P00559,Cairo Hospital
+54,M,NAP,133.0,203.0,0,ST,137.0,N,0.2,Up,0,P00560,Cleveland Clinic
+54,M,ATA,132.0,182.0,0,ST,141.0,N,0.1,Up,0,P00561,Johns Hopkins
+59,M,ASY,,274.0,0,Normal,154.0,Y,2.0,Flat,0,P00562,Unknown
+55,M,ASY,135.0,204.0,1,ST,126.0,Y,1.1,Flat,1,P00563,Johns Hopkins
+57,M,ASY,,270.0,1,ST,160.0,Y,2.0,Flat,1,P00564,Cleveland Clinic
+61,M,ASY,141.0,292.0,0,ST,115.0,Y,1.7,Flat,1,P00565,Mayo Clinic
+41,M,ASY,150.0,171.0,0,Normal,128.0,Y,1.5,Flat,0,P00566,Unknown
+71,M,ASY,130.0,221.0,0,ST,115.0,Y,0.0,Flat,1,P00567,Johns Hopkins
+38,M,ASY,110.0,289.0,0,Normal,105.0,Y,1.5,Down,1,P00568,Cairo Hospital
+55,M,ASY,158.0,217.0,0,Normal,110.0,Y,2.5,Flat,1,P00569,Mayo Clinic
+56,M,ASYMPTOMATIC,128.0,223.0,0,ST,119.0,Y,2.0,Down,1,P00570,Johns Hopkins
+69,M,ASY,140.0,110.0,1,Normal,109.0,Y,1.5,Flat,1,P00571,Cairo Hospital
+64,M,ASY,150.0,193.0,0,ST,135.0,Y,0.5,Flat,1,P00572,Cleveland Clinic
+72,M,ASY,160.0,123.0,1,normal,130.0,N,1.5,Flat,1,P00573,Cairo Hospital
+69,M,ASY,142.0,210.0,1,ST,112.0,Y,1.5,Flat,1,P00574,Johns Hopkins
+56,M,ASY,137.0,282.0,1,Normal,126.0,Y,1.2,Flat,1,P00575,Johns Hopkins
+62,M,ASY,139.0,170.0,0,ST,120.0,Y,3.0,Flat,1,P00576,Cleveland Clinic
+67,M,ASY,146.0,369.0,0,Normal,110.0,Y,1.9,Flat,1,P00577,Cairo Hospital
+57,,ASY,156.0,173.0,0,normal,119.0,Y,3.0,Down,1,P00578,Cairo Hospital
+69,M,ASY,145.0,289.0,1,ST,110.0,Y,1.8,Flat,1,P00579,Cleveland Clinic
+51,M,ASY,131.0,152.0,1,LVH,130.0,Y,1.0,Flat,1,P00580,Cairo Hospital
+48,M,ASY,140.0,208.0,0,Normal,159.0,Y,1.5,Up,1,P00581,Cleveland Clinic
+69,M,ASY,122.0,216.0,1,LVH,84.0,Y,0.0,Flat,1,P00582,Mayo Clinic
+69,M,NAP,,,0,LVH,126.0,N,0.3,Up,0,P00583,Johns Hopkins
+64,M,ASY,141.0,244.0,1,ST,116.0,Y,1.5,Flat,1,P00584,Mayo Clinic
+57,M,ATA,180.0,285.0,1,ST,120.0,N,0.8,Flat,1,P00585,Unknown
+53,M,ASY,124.0,243.0,0,Normal,122.0,Y,2.0,Flat,1,P00586,Unknown
+37,M,NAP,118.0,240.0,0,LVH,165.0,N,1.0,Flat,0,P00587,Unknown
+67,M,ASY,,12000.0,0,ST,122.0,Y,2.0,Flat,1,P00588,Cleveland Clinic
+74,M,NAP,140.0,237.0,1,Normal,94.0,N,0.0,Flat,1,P00589,Cairo Hospital
+63,M,ATA,136.0,165.0,0,ST,133.0,N,0.2,Up,0,P00590,Mayo Clinic
+58,M,ASY,100.0,213.0,0,ST,110.0,N,0.0,Up,0,P00591,Mayo Clinic
+61,M,ASY,190.0,287.0,1,LVH,150.0,Y,2.0,Down,1,P00592,Mayo Clinic
+64,M,ASY,130.0,,1,LVH,130.0,N,0.0,Flat,1,P00593,Mayo Clinic
+58,M,ASY,160.0,256.0,1,LVH,113.0,Y,1.0,Up,1,P00594,Unknown
+60,M,ASY,130.0,186.0,1,LVH,140.0,Y,0.5,Flat,1,P00595,Mayo Clinic
+57,M,ASY,122.0,264.0,0,LVH,100.0,N,0.0,Flat,1,P00596,Cairo Hospital
+55,M,NAP,133.0,185.0,0,ST,136.0,N,0.2,Up,0,P00597,Unknown
+55,M,ASY,120.0,226.0,0,LVH,127.0,Y,1.7,Down,1,P00598,Mayo Clinic
+56,M,ASY,130.0,203.0,1,Normal,98.0,N,1.5,Flat,1,P00599,Cleveland Clinic
+57,M,ASY,130.0,207.0,0,ST,96.0,Y,1.0,Flat,0,P00600,Johns Hopkins
+61,M,NAP,140.0,284.0,0,Normal,123.0,Y,1.3,Flat,1,P00601,Johns Hopkins
+61,M,ASYMPTOMATIC,120.0,337.0,0,Normal,98.0,Y,0.0,Flat,1,P00602,Johns Hopkins
+74,M,ASY,155.0,,0,Normal,112.0,Y,1.5,Down,1,P00603,Unknown
+68,M,NAP,134.0,254.0,1,Normal,151.0,Y,0.0,Up,0,P00604,Mayo Clinic
+51,F,ASY,114.0,258.0,1,LVH,96.0,N,1.0,Up,0,P00605,Unknown
+62,M,ASY,160.0,254.0,1,ST,108.0,Y,3.0 mm,Flat,1,P00606,Cairo Hospital
+53,M,ASY,144.0,300.0,1,ST,128.0,Y,1.5,Flat,1,P00607,Cleveland Clinic
+62,M,ASY,158.0,170.0,0,ST,138.0,Y,0.0,Flat,1,P00608,Cleveland Clinic
+46,M,ASY,134.0,310.0,0,Normal,126.0,N,0.0 mm,Flat,1,P00609,Johns Hopkins
+54,F,ASY,127.0,333.0,1,ST,154.0,N,0.0,Flat,1,P00610,Johns Hopkins
+62,M,TA,135.0,139.0,0,ST,137.0,N,0.2,Up,0,P00611,Johns Hopkins
+55,M,ASY,122.0,223.0,1,normal,100.0,N,0.0,Flat,1,P00612,Mayo Clinic
+58,M,ASY,140.0,385.0,1,LVH,135.0,N,0.3,Up,0,P00613,Cairo Hospital
+62,M,ATA,120.0,254.0,0,LVH,93.0,Y,0.0,Flat,1,P00614,Cairo Hospital
+70,M,ASY,130.0,322.0,0,LVH,109.0,N,2.4,Flat,1,P00615,Cairo Hospital
+67,F,NAP,,,0,LVH,160.0,N,,Flat,0,P00616,Cairo Hospital
+57,M,ATA,124.0,261.0,0,Normal,,N,0.3,Up,1,P00617,Johns Hopkins
+64,M,ASY,128.0,263.0,0,Normal,105.0,Y,0.2,Flat,0,P00618,Cleveland Clinic
+74,F,ATA,,269.0,0,LVH,121.0,Y,0.2,Up,0,P00619,Johns Hopkins
+65,M,ASY,120.0,177.0,0,Normal,140.0,N,0.4,Up,0,P00620,Cairo Hospital
+56,M,NAP,130.0,256.0,1,LVH,142.0,Y,0.6,Flat,1,P00621,Johns Hopkins
+59,M,ASY,110.0,239.0,0,LVH,142.0,Y,1.2,Flat,1,P00622,Cairo Hospital
+60,M,ASY,140.0,293.0,0,LVH,170.0,N,1.2,Flat,1,P00623,Unknown
+63,F,ASY,150.0,407.0,0,LVH,154.0,N,4.0,Flat,1,P00624,Cleveland Clinic
+59,M,ASY,135.0,234.0,0,Normal,161.0,N,0.5,Flat,0,P00625,Unknown
+53,M,ASY,142.0,226.0,0,LVH,111.0,Y,0.0,Up,0,P00626,Mayo Clinic
+44,M,NAP,140.0,235.0,0,LVH,180.0,N,0.0,Up,0,P00627,Johns Hopkins
+61,M,TA,,234.0,0,LVH ,145.0,N,2.6,Flat,1,P00628,Mayo Clinic
+57,F,ASY,128.0,303.0,0,LVH,159.0,N,0.0,Up,0,P00629,Johns Hopkins
+71,F,ASY,112.0,149.0,0,Normal,125.0,N,1.6,Flat,0,P00630,Unknown
+46,M,ASY,,311.0,0,Normal,120.0,Y,1.8,Flat,1,P00631,Cairo Hospital
+53,M,ASY,140.0,203.0,1,normal,155.0,Y,3.1,Down,1,P00632,Cairo Hospital
+64,M,TA,110.0,211.0,0,LVH,144.0,Y,,Flat,0,P00633,Johns Hopkins
+40,M,TA,140.0,,0,Normal,178.0,Y,,Up,0,P00634,Cairo Hospital
+67,M,ASY,120.0,229.0,0,LVH,129.0,Y,2.6 mm,Flat,1,P00635,Unknown
+48,M,ATA,130.0,245.0,0,LVH,180.0,N,0.2,Flat,0,P00636,Cairo Hospital
+43,M,ASY,115.0,303.0,0,Normal,181.0,N,1.2,Flat,0,P00637,Unknown
+47,M,ASY,112.0,204.0,0,Normal,143.0,N,0.1,Up,0,P00638,Mayo Clinic
+54,F,ATA,132.0,288.0,1,LVH,159.0,Y,0.0,Up,0,P00639,Unknown
+48,F,NAP,130.0,275.0,0,Normal,139.0,N,0.2,Up,0,P00640,Cleveland Clinic
+3,F,ASY,138.0,243.0,0,LVH,152.0,Y,0.0,Flat,0,P00641,Cleveland Clinic
+51,F,NAP,120.0,295.0,0,LVH,157.0,N,0.6,Up,0,P00642,Cleveland Clinic
+58,M,ASYMPTOMATIC,112.0,230.0,0,LVH,165.0,N,2.5,Flat,1,P00643,Johns Hopkins
+71,F,NAP,110.0,265.0,1,LVH,130.0,N,0.0,Up,0,P00644,Johns Hopkins
+57,M,NAP,128.0,229.0,0,LVH,150.0,N,0.4,Flat,1,P00645,Johns Hopkins
+66,M,ASY,160.0,228.0,0,LVH,138.0,N,,Up,0,P00646,Unknown
+37,F,NAP,120.0,215.0,0,Normal,170.0,N,0.0,Up,0,P00647,Johns Hopkins
+59,M,ASY,170.0,326.0,0,LVH,140.0,Y,3.4,Down,1,P00648,Mayo Clinic
+50,M,ASY,144.0,200.0,0,LVH,126.0,Y,0.9,Flat,1,P00649,Cleveland Clinic
+48,M,ASY,130.0,,1,LVH,150.0,Y,0.0,Up,1,P00650,Unknown
+61,M,ASY,140.0,207.0,0,LVH,138.0,Y,1.9,Up,1,P00651,Cleveland Clinic
+59,M,TA,160.0,273.0,0,LVH,125.0,N,0.0,Up,1,P00652,Johns Hopkins
+42,M,NAP,130.0,180.0,0,Normal,150.0,N,0.0,Up,0,P00653,Unknown
+48,M,ASY,122.0,222.0,0,LVH,186.0,N,0.0,Up,0,P00654,Cairo Hospital
+40,M,ASY,152.0,,0,Normal,181.0,N,0.0,Up,1,P00655,Mayo Clinic
+62,F,ASY,124.0,209.0,0,Normal,163.0,N,0.0,Up,0,P00656,Johns Hopkins
+44,M,NAP,130.0,233.0,0,Normal,179.0,Y,0.4,Up,0,P00657,Johns Hopkins
+46,M,ATA,101.0,197.0,1,Normal,156.0,N,0.0,Up,0,P00658,Mayo Clinic
+59,,NAP,126.0,218.0,1,Normal,134.0,N,2.2,Flat,1,P00659,Mayo Clinic
+58,M,NAP,140.0,211.0,1,LVH,165.0,N,0.0,Up,0,P00660,Cairo Hospital
+49,M,NAP,118.0,149.0,0,LVH,126.0,N,0.8,Up,1,P00661,Johns Hopkins
+44,M,ASY,110.0,197.0,0,LVH,177.0,N,0.0,Up,1,P00662,Johns Hopkins
+66,M,ATA,160.0,246.0,0,Normal,120.0,Y,0.0,Flat,1,P00663,Cleveland Clinic
+65,F,ASY,150.0,225.0,0,LVH,114.0,N,1.0,Flat,1,P00664,Unknown
+42,M,ata,136.0,315.0,0,Normal,125.0,Y,1.8,Flat,1,P00665,Unknown
+52,M,ATA,128.0,205.0,1,Normal,184.0,N,0.0,Up,0,P00666,Cleveland Clinic
+65,F,NAP,140.0,417.0,1,LVH,157.0,N,0.8,Up,0,P00667,Unknown
+63,F,ATA,140.0,,0,LVH ,179.0,N,0.0,Up,0,P00668,Mayo Clinic
+45,F,ATA,130.0,234.0,0,LVH,175.0,N,0.6,Flat,0,P00669,Unknown
+41,F,ATA,105.0,198.0,0,Normal,168.0,N,0.0,Up,0,P00670,Unknown
+61,M,ASY,138.0,166.0,0,LVH,125.0,Y,3.6,Flat,1,P00671,Cleveland Clinic
+60,F,NAP,120.0,,1,Normal,96.0,N,0.0,Up,0,P00672,Cairo Hospital
+59,F,ASY,174.0,249.0,0,Normal,143.0,Y,0.0,Flat,1,P00673,Unknown
+62,M,ATA,120.0,281.0,0,LVH,103.0,N,1.4,Flat,1,P00674,Unknown
+57,M,NAP,150.0,,1,Normal,173.0,N,0.2,Up,0,P00675,Cairo Hospital
+51,F,ASY,130.0,305.0,0,Normal,142.0,Y,1.2,Flat,1,P00676,Cleveland Clinic
+44,M,NAP,120.0,226.0,0,Normal,169.0,N,0.0,Up,0,P00677,Cairo Hospital
+60,F,ASYMPTOMATIC,150.0,240.0,0,Normal,171.0,N,0.9,Up,0,P00678,Cleveland Clinic
+63,M,TA,145.0,,1,LVH,150.0,N,2.3,Down,0,P00679,Mayo Clinic
+57,M,ASY,150.0,276.0,0,LVH,112.0,Y,0.6,Flat,1,P00680,Cleveland Clinic
+51,M,ASY,140.0,261.0,0,LVH,186.0,Y,0.0,Up,0,P00681,Mayo Clinic
+58,F,ATA,136.0,319.0,1,LVH,152.0,N,0.0,Up,1,P00682,Mayo Clinic
+44,F,NAP,118.0,242.0,0,Normal,149.0,N,0.3,Flat,0,P00683,Cleveland Clinic
+47,M,NAP,108.0,243.0,0,Normal,152.0,N,0.0,Up,1,P00684,Johns Hopkins
+61,M,ASY,120.0,260.0,0,Normal,140.0,Y,3.6,Flat,1,P00685,Cleveland Clinic
+57,F,ASYMPTOMATIC,120.0,354.0,0,Normal,163.0,Y,0.6,Up,0,P00686,Unknown
+70,M,ATA,156.0,245.0,0,LVH,143.0,N,0.0,Up,0,P00687,Unknown
+76,F,NAP,140.0,197.0,0,ST,116.0,N,1.1,Flat,0,P00688,Johns Hopkins
+67,F,ASY,106.0,223.0,0,Normal,142.0,N,0.3,Up,0,P00689,Mayo Clinic
+45,M,ASY,142.0,309.0,0,LVH,147.0,Y,0.0,Flat,1,P00690,Johns Hopkins
+45,M,ASY,104.0,208.0,0,LVH,148.0,Y,3.0,Flat,0,P00691,Unknown
+39,F,NAP,94.0,199.0,0,normal,179.0,N,0.0,Up,0,P00692,Johns Hopkins
+42,F,NAP,120.0,209.0,0,Normal,,N,0.0,Flat,0,P00693,Cleveland Clinic
+56,M,ata,120.0,,0,Normal,178.0,N,0.8,Up,0,P00694,Johns Hopkins
+58,M,ASY,146.0,218.0,0,Normal,105.0,N,2.0,Flat,1,P00695,Mayo Clinic
+35,,ASY,120.0,198.0,0,Normal,130.0,Y,1.6,Flat,1,P00696,Cleveland Clinic
+58,M,ASY,150.0,270.0,0,LVH,111.0,Y,0.8,Up,1,P00697,Cairo Hospital
+41,M,NAP,130.0,214.0,0,LVH,168.0,N,2.0,Flat,0,P00698,Unknown
+57,M,ASY,110.0,201.0,0,Normal,126.0,Y,1.5,Flat,0,P00699,Unknown
+42,M,TA,148.0,244.0,0,LVH,178.0,N,0.8,Up,0,P00700,Johns Hopkins
+62,M,ATA,128.0,208.0,1,LVH,140.0,N,0.0,Up,0,P00701,Cleveland Clinic
+59,M,TA,178.0,270.0,0,LVH,145.0,N,4.2,Down,0,P00702,Cairo Hospital
+41,F,ATA,126.0,306.0,0,Normal,163.0,N,0.0,Up,0,P00703,Cleveland Clinic
+50,M,ASY,150.0,243.0,0,LVH,128.0,N,2.6,Flat,1,P00704,Unknown
+59,,ATA,140.0,221.0,0,Normal,,Y,0.0,Up,0,P00705,Cleveland Clinic
+61,F,ASY,130.0,330.0,0,LVH,169.0,N,0.0,Up,1,P00706,Cairo Hospital
+54,M,ASY,124.0,266.0,0,LVH,109.0,Y,2.2,Flat,1,P00707,Johns Hopkins
+54,M,ASYMPTOMATIC,110.0,206.0,0,LVH,108.0,Y,0.0,Flat,1,P00708,Mayo Clinic
+52,M,ASY,125.0,212.0,0,Normal,168.0,N,1.0,Up,1,P00709,Cleveland Clinic
+47,M,ASY,110.0,275.0,0,LVH,118.0,Y,1.0,Flat,1,P00710,Mayo Clinic
+66,M,ASY,120.0,302.0,0,LVH,151.0,N,0.4,Flat,0,P00711,Unknown
+58,M,ASY,100.0,234.0,0,Normal,156.0,N,0.1,Up,1,P00712,Johns Hopkins
+64,F,NAP,140.0,,0,Normal,133.0,N,0.2,Up,0,P00713,Johns Hopkins
+50,F,ATA,120.0,244.0,0,Normal,162.0,N,1.1,Up,0,P00714,Cleveland Clinic
+44,F,NAP,108.0,141.0,0,LVH ,175.0,N,0.6,Flat,0,P00715,Johns Hopkins
+67,M,ASY,120.0,,0,Normal,71.0,N,1.0,Flat,1,P00716,Cleveland Clinic
+49,F,ASY,130.0,269.0,0,Normal,163.0,N,0.0,Up,0,P00717,Cleveland Clinic
+57,M,ASY,165.0,,1,LVH,124.0,N,N/A,Flat,1,P00718,Mayo Clinic
+63,M,ASY,130.0,254.0,0,LVH,147.0,N,1.4,Flat,1,P00719,Johns Hopkins
+48,M,ASY,124.0,274.0,0,LVH,166.0,N,,Flat,1,P00720,Cleveland Clinic
+51,M,NAP,100.0,222.0,0,Normal,,Y,N/A,Flat,0,P00721,Mayo Clinic
+60,F,ASY,150.0,258.0,0,LVH,157.0,N,2.6,Flat,1,P00722,Cairo Hospital
+59,M,ASY,140.0,177.0,0,Normal,162.0,Y,0.0,Up,1,P00723,Mayo Clinic
+45,,ATA,112.0,160.0,0,Normal,138.0,N,0.0,Flat,0,P00724,Mayo Clinic
+55,F,ASY,180.0,327.0,0,ST,,Y,3.4,Flat,1,P00725,Cleveland Clinic
+41,M,ATA,110.0,235.0,0,Normal,153.0,N,0.0,Up,0,P00726,Unknown
+60,F,ASY,158.0,305.0,0,LVH,161.0,N,0.0,Up,1,P00727,Unknown
+54,F,NAP,135.0,304.0,1,Normal,170.0,N,0.0,Up,0,P00728,Unknown
+42,M,ATA,120.0,295.0,0,Normal,162.0,N,0.0,Up,0,P00729,Mayo Clinic
+49,F,ATA,134.0,271.0,0,Normal,,N,0.0,Flat,0,P00730,Cleveland Clinic
+46,M,ASY,120.0,249.0,0,LVH,144.0,N,0.8,Up,1,P00731,Johns Hopkins
+56,F,ASY,200.0,,1,LVH,133.0,Y,,Down,1,P00732,Mayo Clinic
+66,F,TA,150.0,226.0,0,Normal,114.0,N,2.6,Down,0,P00733,Mayo Clinic
+56,M,ASY,130.0,283.0,1,LVH,103.0,Y,1.6,Down,1,P00734,Cleveland Clinic
+49,M,NAP,120.0,188.0,0,Normal,139.0,N,2.0,Flat,1,P00735,Cairo Hospital
+54,M,ASY,122.0,286.0,0,LVH,116.0,Y,,Flat,1,P00736,Mayo Clinic
+57,M,ASY,152.0,274.0,0,Normal,88.0,Y,1.2,Flat,1,P00737,Cairo Hospital
+65,F,NAP,160.0,360.0,0,LVH,151.0,N,0.8,Up,0,P00738,Cairo Hospital
+54,M,NAP,125.0,273.0,0,LVH,152.0,N,0.5,Down,0,P00739,Unknown
+54,F,NAP,160.0,201.0,0,Normal,163.0,N,0.0,Up,0,P00740,Cleveland Clinic
+62,M,ASY,120.0,267.0,0,Normal,99.0,Y,1.8,Flat,1,P00741,Cairo Hospital
+52,F,NAP,136.0,196.0,0,LVH,169.0,N,0.1,Flat,0,P00742,Cleveland Clinic
+52,M,ATA,134.0,201.0,0,Normal,158.0,N,0.8,Up,0,P00743,Unknown
+60,M,ASY,117.0,230.0,1,Normal,160.0,Y,1.4,Up,1,P00744,Cleveland Clinic
+63,,ASY,108.0,269.0,0,normal,169.0,Y,1.8,Flat,1,P00745,Mayo Clinic
+66,M,ASY,112.0,212.0,0,LVH,132.0,Y,0.1,Up,1,P00746,Cairo Hospital
+42,M,ASY,140.0,226.0,0,Normal,178.0,N,0.0,Up,0,P00747,Cleveland Clinic
+64,M,ASY,120.0,246.0,0,LVH,96.0,Y,,Down,1,P00748,Johns Hopkins
+54,M,NAP,150.0,232.0,0,LVH,165.0,N,1.6,Up,0,P00749,Cleveland Clinic
+46,F,NAP,142.0,177.0,0,LVH,160.0,Y,1.4,Down,0,P00750,Cairo Hospital
+67,F,NAP,152.0,277.0,0,Normal,172.0,N,0.0,Up,0,P00751,Unknown
+56,M,ASY,125.0,,1,LVH,144.0,Y,,Flat,1,P00752,Unknown
+34,F,ata,118.0,210.0,0,Normal,192.0,N,,Up,0,P00753,Cairo Hospital
+57,M,ASY,132.0,207.0,0,Normal,168.0,Y,0.0,Up,0,P00754,Mayo Clinic
+64,M,ASY,145.0,212.0,0,LVH,132.0,N,2.0,Flat,1,P00755,Mayo Clinic
+59,M,ASY,138.0,271.0,0,LVH,182.0,N,0.0,Up,0,P00756,Unknown
+50,M,NAP,140.0,233.0,0,Normal,163.0,N,0.6,Flat,1,P00757,Unknown
+51,M,TA,125.0,,0,LVH,125.0,Y,1.4,Up,0,P00758,Cairo Hospital
+54,M,ATA,192.0,,0,LVH,195.0,N,0.0,Up,1,P00759,Mayo Clinic
+53,M,ASY,123.0,282.0,0,Normal,95.0,Y,2.0,Flat,1,P00760,Unknown
+52,M,ASY,112.0,230.0,0,Normal,160.0,N,0.0,Up,1,P00761,Mayo Clinic
+40,M,ASY,110.0,167.0,0,LVH,114.0,Y,2.0,Flat,1,P00762,Unknown
+58,M,NAP,132.0,224.0,0,LVH,173.0,N,3.2,Up,1,P00763,Cleveland Clinic
+150,F,NAP,112.0,268.0,0,LVH,172.0,Y,0.0,Up,0,P00764,Johns Hopkins
+41,M,ata,112.0,250.0,0,Normal,179.0,N,0.0,Up,0,P00765,Cleveland Clinic
+50,F,NAP,120.0,219.0,0,Normal,158.0,N,1.6,Flat,0,P00766,Unknown
+54,F,NAP,108.0,267.0,0,LVH,167.0,N,0.0,Up,0,P00767,Johns Hopkins
+64,F,ASY,130.0,,0,Normal,122.0,N,,Flat,0,P00768,Johns Hopkins
+51,F,NAP,130.0,256.0,0,LVH,149.0,N,0.5,Up,0,P00769,Unknown
+46,F,ATA,105.0,204.0,0,Normal,172.0,N,0.0,Up,0,P00770,Unknown
+55,M,ASY,140.0,217.0,0,Normal,111.0,Y,5.6,Down,1,P00771,Mayo Clinic
+45,M,ATA,128.0,308.0,0,LVH,170.0,N,0.0 mm,Up,0,P00772,Unknown
+56,M,TA,120.0,,0,LVH,162.0,N,1.9,Flat,0,P00773,Cairo Hospital
+66,F,ASY,178.0,228.0,1,Normal,165.0,Y,1.0,Flat,1,P00774,Unknown
+38,M,TA,120.0,231.0,0,Normal,182.0,Y,3.8,Flat,1,P00775,Cairo Hospital
+62,F,ASY,150.0,244.0,0,Normal,154.0,Y,1.4,Flat,1,P00776,Unknown
+55,M,ATA,130.0,262.0,0,Normal,155.0,N,0.0,Up,0,P00777,Mayo Clinic
+58,M,ASY,128.0,259.0,0,LVH,130.0,Y,3.0,Flat,1,P00778,Cairo Hospital
+43,M,ASY,110.0,211.0,0,Normal,161.0,N,,Up,0,P00779,Cleveland Clinic
+64,F,ata,180.0,325.0,0,Normal,,Y,0.0,Up,0,P00780,Cairo Hospital
+50,F,ASY,110.0,254.0,0,LVH,159.0,N,0.0,Up,0,P00781,Mayo Clinic
+200,M,NAP,130.0,197.0,1,LVH,,N,N/A,Down,0,P00782,Cairo Hospital
+45,F,ASY,138.0,236.0,0,LVH,152.0,Y,0.2,Flat,0,P00783,Unknown
+65,M,TA,138.0,282.0,1,LVH,174.0,N,1.4,Flat,1,P00784,Unknown
+69,M,TA,160.0,234.0,1,LVH,131.0,N,0.1,Flat,0,P00785,Mayo Clinic
+69,M,NAP,140.0,254.0,0,LVH,146.0,N,2.0,Flat,1,P00786,Johns Hopkins
+67,M,ASYMPTOMATIC,100.0,299.0,0,LVH,125.0,Y,0.9,Flat,1,P00787,Unknown
+68,F,NAP,120.0,211.0,0,LVH,,N,1.5,Flat,0,P00788,Cleveland Clinic
+34,M,TA,118.0,182.0,0,LVH,174.0,N,0.0,Up,0,P00789,Mayo Clinic
+62,F,ASY,138.0,294.0,1,Normal,106.0,N,1.9,Flat,1,P00790,Cairo Hospital
+51,M,ASY,140.0,298.0,0,Normal,122.0,Y,4.2,Flat,1,P00791,Cairo Hospital
+46,M,NAP,150.0,231.0,0,Normal,147.0,N,3.6,Flat,1,P00792,Cleveland Clinic
+67,M,ASY,125.0,,1,Normal,163.0,N,,Flat,1,P00793,Unknown
+50,M,ata,129.0,196.0,0,Normal,163.0,N,0.0,Up,0,P00794,Mayo Clinic
+42,M,NAP,120.0,240.0,1,Normal,194.0,N,0.8,Down,0,P00795,Cleveland Clinic
+56,,ASY,134.0,409.0,0,LVH,150.0,Y,1.9,Flat,1,P00796,Unknown
+41,M,ASY,110.0,172.0,0,LVH,158.0,N,,Up,1,P00797,Mayo Clinic
+42,F,ASY,102.0,265.0,0,normal,122.0,N,0.6,Flat,0,P00798,Cairo Hospital
+53,M,NAP,130.0,,1,LVH,173.0,N,0.0,Up,0,P00799,Mayo Clinic
+43,M,NAP,130.0,315.0,0,Normal,162.0,N,1.9,Up,0,P00800,Johns Hopkins
+56,M,ASY,132.0,184.0,0,normal,,Y,2.1,Flat,1,P00801,Mayo Clinic
+52,M,ASY,108.0,233.0,1,Normal,147.0,N,0.1,Up,0,P00802,Johns Hopkins
+62,F,ASY,140.0,394.0,0,LVH,157.0,N,1.2,Flat,0,P00803,Mayo Clinic
+70,M,NAP,160.0,269.0,0,Normal,112.0,Y,2.9,Flat,1,P00804,Johns Hopkins
+54,M,ASY,140.0,239.0,0,Normal,160.0,N,1.2,Up,0,P00805,Cairo Hospital
+70,M,ASY,145.0,174.0,0,Normal,125.0,Y,2.6,Down,1,P00806,Unknown
+54,M,ATA,108.0,,0,Normal,156.0,N,0.0,Up,0,P00807,Johns Hopkins
+35,M,ASY,126.0,282.0,0,LVH,156.0,Y,0.0,Up,1,P00808,Johns Hopkins
+48,M,NAP,,255.0,1,Normal,175.0,N,0.0,Up,0,P00809,Cairo Hospital
+55,F,ATA,135.0,250.0,0,LVH,161.0,N,1.4,Flat,0,P00810,Johns Hopkins
+58,F,ASY,100.0,248.0,0,LVH,122.0,N,1.0,Flat,0,P00811,Cleveland Clinic
+54,F,NAP,110.0,214.0,0,Normal,158.0,N,1.6,Flat,0,P00812,Cairo Hospital
+69,F,TA,,239.0,0,Normal,151.0,N,,Up,0,P00813,Cleveland Clinic
+77,M,ASY,125.0,304.0,0,LVH,162.0,Y,0.0,Up,1,P00814,Cairo Hospital
+68,M,NAP,118.0,277.0,0,Normal,151.0,N,1.0,Up,0,P00815,Johns Hopkins
+58,M,ASY,125.0,300.0,0,LVH,171.0,N,,Up,1,P00816,Cleveland Clinic
+60,M,ASY,125.0,258.0,0,LVH,141.0,Y,2.8,Flat,1,P00817,Johns Hopkins
+51,,ASY,140.0,299.0,0,Normal,173.0,Y,1.6,Up,1,P00818,Cairo Hospital
+55,M,ASY,160.0,289.0,0,LVH,145.0,Y,0.8,Flat,1,P00819,Johns Hopkins
+52,M,TA,152.0,298.0,1,Normal,178.0,N,1.2,Flat,0,P00820,Cleveland Clinic
+60,F,NAP,102.0,318.0,0,Normal,160.0,N,0.0,Up,0,P00821,Cleveland Clinic
+58,M,NAP,105.0,,0,LVH,154.0,Y,0.6,Flat,0,P00822,Johns Hopkins
+64,M,NAP,125.0,309.0,0,Normal,131.0,Y,1.8,Flat,1,P00823,Mayo Clinic
+37,,NAP,,,0,Normal,187.0,N,3.5,Down,0,P00824,Cairo Hospital
+59,M,TA,170.0,288.0,0,LVH,159.0,N,0.2,Flat,1,P00825,Cairo Hospital
+51,M,NAP,125.0,,1,LVH,166.0,N,2.4,Flat,0,P00826,Johns Hopkins
+43,F,NAP,122.0,213.0,0,Normal,165.0,N,0.2,Flat,0,P00827,Mayo Clinic
+58,,ASY,,216.0,0,LVH,131.0,Y,2.2,Flat,1,P00828,Cleveland Clinic
+29,M,ATA,130.0,204.0,0,LVH,202.0,N,0.0,Up,0,P00829,Unknown
+41,F,ATA,130.0,204.0,0,LVH,172.0,N,,Up,0,P00830,Unknown
+63,F,NAP,135.0,252.0,0,LVH,172.0,N,0.0,Up,0,P00831,Johns Hopkins
+51,M,NAP,94.0,227.0,0,Normal,154.0,Y,0.0,Up,0,P00832,Mayo Clinic
+54,M,NAP,120.0,258.0,0,LVH,147.0,N,0.4,Flat,0,P00833,Mayo Clinic
+44,M,ATA,120.0,220.0,0,Normal,170.0,N,0.0,Up,0,P00834,Cairo Hospital
+54,M,ASY,110.0,239.0,0,Normal,126.0,Y,,Flat,1,P00835,Cleveland Clinic
+65,M,ASY,135.0,254.0,0,LVH,127.0,N,2.8,Flat,1,P00836,Mayo Clinic
+57,M,NAP,150.0,168.0,0,Normal,174.0,N,1.6,Up,0,P00837,Unknown
+63,M,ASY,130.0,330.0,1,LVH,132.0,Y,1.8,Up,1,P00838,Cleveland Clinic
+35,,ASY,,183.0,0,Normal,182.0,N,1.4 mm,Up,0,P00839,Cleveland Clinic
+41,M,ATA,135.0,203.0,0,Normal,132.0,N,0.0,Flat,0,P00840,Johns Hopkins
+62,F,NAP,130.0,263.0,0,Normal,97.0,N,1.2,Flat,1,P00841,Mayo Clinic
+43,F,ASY,132.0,341.0,1,LVH,136.0,Y,N/A,Flat,1,P00842,Johns Hopkins
+58,F,TA,,283.0,1,LVH,162.0,N,N/A,Up,0,P00843,Mayo Clinic
+52,M,TA,118.0,186.0,0,LVH,190.0,N,0.0,Flat,0,P00844,Cairo Hospital
+61,F,ASY,145.0,307.0,0,LVH,146.0,Y,1.0,Flat,1,P00845,Johns Hopkins
+39,M,ASY,118.0,,0,Normal,,N,1.2,Flat,1,P00846,Johns Hopkins
+45,M,ASY,115.0,260.0,0,LVH,185.0,N,0.0,Up,0,P00847,Unknown
+52,M,ASY,128.0,255.0,0,Normal,161.0,Y,0.0,Up,1,P00848,Johns Hopkins
+62,M,ASYMPTOMATIC,130.0,231.0,0,Normal,146.0,N,1.8,Flat,0,P00849,Mayo Clinic
+62,F,ASY,160.0,164.0,0,LVH,145.0,N,N/A,Down,1,P00850,Unknown
+53,F,ASY,138.0,234.0,0,LVH,160.0,N,0.0,Up,0,P00851,Johns Hopkins
+43,M,ASY,120.0,177.0,0,LVH,120.0,Y,2.5,Flat,1,P00852,Johns Hopkins
+47,M,ata,138.0,257.0,0,LVH,156.0,N,0.0,Up,0,P00853,Cairo Hospital
+52,M,ATA,120.0,325.0,0,Normal,172.0,N,0.2,Up,0,P00854,Johns Hopkins
+68,M,NAP,180.0,274.0,1,LVH,150.0,Y,1.6,Flat,1,P00855,Cleveland Clinic
+39,M,NAP,140.0,321.0,0,LVH,182.0,N,0.0,Up,0,P00856,Unknown
+53,F,ASY,130.0,264.0,0,LVH ,143.0,N,0.4,Flat,0,P00857,Cleveland Clinic
+62,F,ASY,140.0,268.0,0,LVH,160.0,N,3.6,Down,1,P00858,Unknown
+51,F,NAP,140.0,308.0,0,LVH,,N,1.5,Up,0,P00859,Cairo Hospital
+5,M,ASY,130.0,253.0,0,Normal,144.0,Y,1.4,Up,1,P00860,Johns Hopkins
+65,M,ASY,110.0,248.0,0,LVH ,158.0,N,0.6,Up,1,P00861,Johns Hopkins
+65,,NAP,155.0,269.0,0,Normal,148.0,N,0.8,Up,0,P00862,Johns Hopkins
+60,M,NAP,,185.0,0,LVH,155.0,N,N/A,Flat,1,P00863,Unknown
+60,M,ASY,145.0,282.0,0,LVH,142.0,Y,2.8,Flat,1,P00864,Johns Hopkins
+54,M,ASY,120.0,188.0,0,Normal,113.0,N,1.4,Flat,1,P00865,Cleveland Clinic
+44,M,ATA,130.0,,0,LVH,188.0,N,0.0,Up,0,P00866,Johns Hopkins
+44,M,ASY,112.0,290.0,0,LVH,153.0,N,0.0,Up,1,P00867,Cairo Hospital
+51,M,NAP,110.0,175.0,0,Normal,123.0,N,0.6,Up,0,P00868,Cleveland Clinic
+59,M,NAP,150.0,212.0,1,Normal,157.0,N,1.6,Up,0,P00869,Johns Hopkins
+71,F,ATA,160.0,302.0,0,Normal,162.0,N,0.4,Up,0,P00870,Johns Hopkins
+61,M,NAP,150.0,243.0,1,Normal,137.0,Y,1.0,Flat,0,P00871,Mayo Clinic
+55,M,ASYMPTOMATIC,132.0,353.0,0,Normal,132.0,Y,1.2,Flat,1,P00872,Unknown
+64,M,NAP,140.0,335.0,0,Normal,158.0,N,0.0,Up,1,P00873,Cleveland Clinic
+43,M,ASY,150.0,247.0,0,Normal,171.0,N,1.5,Up,0,P00874,Mayo Clinic
+58,F,NAP,120.0,340.0,0,Normal,172.0,N,0.0,Up,0,P00875,Cairo Hospital
+60,M,ASY,130.0,206.0,0,LVH,132.0,Y,2.4,Flat,1,P00876,Unknown
+58,M,ATA,120.0,284.0,0,LVH,160.0,N,1.8,Flat,1,P00877,Cleveland Clinic
+49,M,ATA,130.0,266.0,0,Normal,171.0,N,N/A,Up,0,P00878,Johns Hopkins
+48,M,ATA,110.0,229.0,0,Normal,168.0,N,1.0,Down,1,P00879,Cleveland Clinic
+52,M,NAP,172.0,199.0,1,Normal,162.0,N,0.5,Up,0,P00880,Johns Hopkins
+44,M,ATA,120.0,263.0,0,Normal,173.0,N,0.0,Up,0,P00881,Unknown
+56,F,ATA,140.0,294.0,0,LVH,153.0,N,1.3,Flat,0,P00882,Johns Hopkins
+57,,ASY,140.0,192.0,0,Normal,148.0,N,0.4,Flat,0,P00883,Cairo Hospital
+67,M,ASY,160.0,286.0,0,LVH,108.0,Y,1.5,Flat,1,P00884,Johns Hopkins
+2,F,NAP,128.0,216.0,0,LVH,115.0,N,0.0,Up,0,P00885,Cairo Hospital
+52,M,NAP,138.0,223.0,0,Normal,169.0,N,0.0,Up,0,P00886,Unknown
+43,M,ASY,132.0,247.0,1,LVH,,Y,0.1,Flat,1,P00887,Unknown
+52,M,ata,128.0,204.0,1,Normal,156.0,Y,1.0,Flat,1,P00888,Cleveland Clinic
+999,M,TA,134.0,204.0,0,LVH ,162.0,N,,Up,1,P00889,Cairo Hospital
+64,M,TA,170.0,227.0,0,LVH,155.0,N,0.6,Flat,0,P00890,Cairo Hospital
+66,F,NAP,146.0,278.0,0,LVH,152.0,N,0.0,Flat,0,P00891,Mayo Clinic
+39,F,NAP,138.0,220.0,0,Normal,152.0,N,0.0,Flat,0,P00892,Mayo Clinic
+57,M,ATA,154.0,232.0,0,LVH,164.0,N,0.0,Up,1,P00893,Mayo Clinic
+58,F,ASY,130.0,197.0,0,Normal,131.0,N,0.6,Flat,0,P00894,Johns Hopkins
+57,M,ASY,,335.0,0,Normal,143.0,Y,3.0,Flat,1,P00895,Mayo Clinic
+47,M,NAP,130.0,,0,Normal,179.0,N,0.0,Up,0,P00896,Cairo Hospital
+55,F,ata,128.0,205.0,0,ST,130.0,Y,2.0,Flat,1,P00897,Johns Hopkins
+8,M,ATA,122.0,192.0,0,Normal,174.0,N,0.0,Up,0,P00898,Unknown
+61,M,ASY,148.0,203.0,0,Normal,161.0,N,0.0,Up,1,P00899,Cleveland Clinic
+58,M,ASY,114.0,318.0,0,ST,140.0,N,4.4,Down,1,P00900,Mayo Clinic
+58,F,ASY,170.0,225.0,1,LVH,146.0,Y,2.8,Flat,1,P00901,Unknown
+58,M,ATA,125.0,220.0,0,Normal,144.0,N,0.4,Flat,0,P00902,Cairo Hospital
+250,M,ATA,130.0,221.0,0,LVH,,N,0.0,Up,0,P00903,Cleveland Clinic
+56,M,ATA,,240.0,0,Normal,169.0,N,0.0,Down,0,P00904,Unknown
+67,M,NAP,152.0,212.0,0,LVH,150.0,N,,Flat,1,P00905,Cleveland Clinic
+55,F,ATA,132.0,342.0,0,Normal,166.0,N,,Up,0,P00906,Mayo Clinic
+44,M,ASY,120.0,,0,Normal,144.0,Y,2.8,Down,1,P00907,Cairo Hospital
+63,M,ASY,140.0,187.0,0,LVH,144.0,Y,4.0,Up,1,P00908,Cleveland Clinic
+63,F,ASY,124.0,9999.0,0,Normal,136.0,Y,0.0,Flat,1,P00909,Unknown
+41,M,ATA,120.0,157.0,0,Normal,182.0,N,0.0,Up,0,P00910,Mayo Clinic
+59,M,ASY,164.0,176.0,1,LVH,90.0,N,1.0,Flat,1,P00911,Mayo Clinic
+57,F,ASY,140.0,241.0,0,Normal,123.0,Y,0.2,Flat,1,P00912,Unknown
+45,M,TA,110.0,,0,Normal,132.0,N,1.2,Flat,1,P00913,Unknown
+68,M,ASY,144.0,193.0,1,Normal,141.0,N,3.4,Flat,1,P00914,Cleveland Clinic
+57,M,ASY,130.0,131.0,0,Normal,115.0,Y,1.2,Flat,1,P00915,Johns Hopkins
+57,F,ATA,130.0,236.0,0,LVH,174.0,N,0.0,Flat,1,P00916,Mayo Clinic
+38,M,NAP,138.0,175.0,0,Normal,173.0,N,0.0,Up,0,P00917,Cleveland Clinic
+63,F,ATA,140.0,,0,Normal,179.0,N,N/A,Up,0,P00918,Unknown
+53,,NAP,145.0,,0,normal,130.0,N,0.0,Flat,1,P00919,Cleveland Clinic
+65,M,ASY,160.0,,1,ST,122.0,N,1.2,Flat,1,P00920,Unknown
+56,M,ASY,130.0,,0,LVH,,Y,1.0,Flat,1,P00921,Cairo Hospital
+54,M,ATA,108.0,,0,Normal,156.0,N,0.0,Up,0,P00922,Unknown
+67,M,ASY,125.0,,1,Normal,163.0,N,,Flat,1,P00923,Unknown
+56,M,ASY,120.0,,0,ST,148.0,N,0.0,Flat,1,P00924,Unknown
+69,M,NAP,,,0,LVH,126.0,N,0.3,Up,0,P00925,Johns Hopkins
+46,M,TA,140.0,,1,LVH ,175.0,N,2.0,Flat,1,P00926,Unknown
+58,M,ASY,120.0,,0,LVH,106.0,Y,1.5,Down,1,P00927,Mayo Clinic
+56,M,TA,120.0,,0,LVH,162.0,N,N/A,Flat,0,P00928,Mayo Clinic
+62,M,NAP,120.0,,0,LVH,86.0,N,0.0,Up,0,P00929,Cleveland Clinic
+64,F,ASY,130.0,,0,Normal,122.0,N,,Flat,0,P00930,Johns Hopkins
+56,M,ATA,120.0,,0,Normal,178.0,N,0.8,Up,0,P00931,Cleveland Clinic
+57,M,ASY,165.0,,1,LVH,124.0,N,1.0,Flat,1,P00932,Mayo Clinic
+41,M,ASY,125.0,,1,Normal,176.0,N,1.6,Up,1,P00933,Mayo Clinic
+64,F,NAP,140.0,,0,Normal,133.0,N,0.2,Up,0,P00934,Cairo Hospital
+57,M,ASY,95.0,,1,Normal,182.0,N,0.7,Down,1,P00935,Unknown
+39,M,ASY,118.0,,0,Normal,,N,1.2,Flat,1,P00936,Mayo Clinic
+67,F,NAP,,,0,LVH,160.0,N,,Flat,0,P00937,Cleveland Clinic
+67,M,TA,145.0,,0,LVH,125.0,N,0.0,Flat,1,P00938,Cleveland Clinic
+48,F,ASY,150.0,,0,LVH ,130.0,Y,1.0,Flat,0,P00939,Unknown
+40,M,NAP,130.0,,0,Normal,167.0,N,0.0,Up,0,P00940,Unknown
+58,M,ata,105.0,,0,LVH,154.0,Y,0.6,Flat,0,P00941,Cairo Hospital
+74,M,ASY,155.0,,0,Normal,112.0,Y,1.5,Down,1,P00942,Johns Hopkins
+46,M,ASY,120.0,,0,Normal,125.0,Y,1.0,Flat,1,P00943,Cleveland Clinic
+48,M,ATA,130.0,,0,Normal,160.0,N,0.0,Up,0,P00944,Unknown
+69,M,NAP,140.0,,1,ST,118.0,N,2.5,Down,1,P00945,Cleveland Clinic
+44,M,ATA,130.0,,0,LVH,188.0,N,0.0,Up,0,P00946,Unknown
+32,M,ATA,110.0,,0,Normal,184.0,N,0.0,Up,0,P00947,Mayo Clinic
+52,M,ASY,120.0,,0,Normal,150.0,N,0.0,Flat,1,P00948,Cleveland Clinic
+40,M,ASY,152.0,,0,Normal,181.0,N,0.0,Up,1,P00949,Mayo Clinic
+63,M,TA,145.0,,1,LVH,150.0,N,2.3,Down,0,P00950,Cleveland Clinic
+43,M,ASY,150.0,,0,Normal,130.0,Y,2.0,Flat,1,P00951,Johns Hopkins
+56,F,ASY,200.0,,1,LVH,133.0,Y,,Down,1,P00952,Cairo Hospital
+37,,NAP,,,0,Normal,187.0,N,3.5,Down,0,P00953,Mayo Clinic
+52,M,ASY,140.0,,0,Normal,134.0,Y,2.0,Flat,1,P00954,Unknown
+47,M,NAP,130.0,,0,Normal,179.0,N,0.0,Up,0,P00955,Johns Hopkins
+62,,ASY,135.0,,0,Normal,130.0,Y,1.0,Flat,1,P00956,Cleveland Clinic
+57,M,ATA,140.0,,0,ST,145.0,Y,1.0,Flat,1,P00957,Mayo Clinic
